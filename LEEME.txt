@@ -1,0 +1,29 @@
+INGLÉS A TU RITMO — LANDING DE MARKETING DE AFILIADOS
+
+Archivos:
+- index.html: estructura y contenido de la landing.
+- style.css: diseño adaptable a escritorio, tablet y móvil.
+- script.js: menú móvil, filtros de plataformas y navegación suave.
+- course-1.jpg, course-2.jpg, course-3.jpg: imágenes originales del prototipo (se conservan por si deseas reutilizarlas).
+
+Para probar:
+1. Descomprime la carpeta.
+2. Abre index.html en tu navegador.
+3. Para publicar, sube los archivos manteniendo la misma estructura.
+
+IMPORTANTE — ENLACES DE AFILIADO:
+Los botones actualmente llevan a los sitios oficiales públicos de Open English, EF English Live, Babbel y Busuu. Sustituye cada href del botón .affiliate-link por tu URL de afiliado cuando tengas los enlaces aprobados por cada programa. Mantén rel="sponsored noopener".
+
+CONTENIDO:
+Los textos son descriptivos y generales. No se publican precios, descuentos, comisiones, rankings ni testimonios inventados. Verifica características y disponibilidad para Chile antes de añadir afirmaciones específicas.
+
+
+IDENTIDAD PAGAYO
+- Nombre de marca: PAGAYO
+- Eslogan: Conectamos personas con oportunidades
+- Azul marino: #0B2D52
+- Verde natural: #7CB342
+- Celeste: #6EC1D6
+- Rojo coral: #E74C3C
+- Crema: #F8F7F1
+El logotipo se encuentra en pagayo-logo.png.
