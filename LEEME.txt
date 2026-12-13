@@ -1,34 +1,113 @@
-INGLÉS A TU RITMO — LANDING DE MARKETING DE AFILIADOS
+PEGAYO — SITIO + PORTAL DE CONVERSACIONES
 
-Archivos:
-- index.html: estructura y contenido de la landing.
-- style.css: diseño adaptable a escritorio, tablet y móvil.
+QUÉ ES ESTE PROYECTO
+pegayo se presenta como una conectora: escucha lo que busca el cliente y lo
+conecta con la solución y la persona indicada (programa de inglés, clases,
+mentoría o plataformas aliadas). El sitio incluye una landing pública y un
+portal donde cliente y equipo conversan y dan seguimiento al caso.
+
+
+ARCHIVOS
+- index.html: landing pública (posición de conectora, soluciones, plataformas,
+  beneficios, preguntas frecuentes).
+- style.css: estilos de la landing; paleta centralizada en :root.
 - script.js: menú móvil, filtros de plataformas y navegación suave.
-- course-1.jpg, course-2.jpg, course-3.jpg: imágenes originales del prototipo (se conservan por si deseas reutilizarlas).
+- portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
+  panel administrativo).
+- css/portal.css: estilos del portal.
+- js/data.js: capa de datos pura (catálogo, cuentas, conversaciones, filtros,
+  indicadores, persistencia). Sin DOM, reutilizable en Node y navegador.
+- js/portal.js: interfaz del portal sobre js/data.js (rutas por hash, roles,
+  notificaciones, formularios).
+- tests/data.test.mjs: pruebas de la capa de datos (12 casos).
+- course-1.jpg, course-2.jpg, course-3.jpg: imágenes del prototipo original.
+- pegayo-logo.png: logotipo.
+- package.json: solo declara "type": "module" y el comando de pruebas.
 
-Para probar:
-1. Descomprime la carpeta.
-2. Abre index.html en tu navegador.
-3. Para publicar, sube los archivos manteniendo la misma estructura.
 
-IMPORTANTE — ENLACES DE AFILIADO:
-Los botones actualmente llevan a los sitios oficiales públicos de Open English, EF English Live, Babbel y Busuu. Sustituye cada href del botón .affiliate-link por tu URL de afiliado cuando tengas los enlaces aprobados por cada programa. Mantén rel="sponsored noopener".
+CÓMO PROBAR EN LOCAL
+El portal usa módulos ES, así que no funciona abriendo el archivo con file://
+(el navegador bloquea los imports). Levanta un servidor local desde la carpeta:
 
-CONTENIDO:
-Los textos son descriptivos y generales. No se publican precios, descuentos, comisiones, rankings ni testimonios inventados. Verifica características y disponibilidad para Chile antes de añadir afirmaciones específicas.
+  python3 -m http.server 8000
+
+y abre:
+  http://localhost:8000/index.html
+  http://localhost:8000/portal.html
+
+Pruebas de la capa de datos (Node 18 o superior):
+
+  npm test        (equivale a: node --test tests/)
 
 
-IDENTIDAD PAGAYO
-- Nombre de marca: PAGAYO
+CUENTAS DE DEMOSTRACIÓN
+  Rol         Correo                Contraseña
+  Admin       admin@pegayo.pe       pegayo123
+  Equipo      valeria@pegayo.pe     equipo1
+  Equipo      marco@pegayo.pe       equipo2
+  Cliente     camila@correo.pe       cliente1
+  Cliente     diego@correo.pe        cliente2
+
+También puedes crear una cuenta de cliente desde "Crear cuenta".
+
+
+QUÉ HACE EL PORTAL
+- Cliente: abre consultas, ve sus conversaciones, responde y sigue el estado.
+- Equipo: ve las conversaciones asignadas, responde y actualiza el estado.
+- Admin: panel con indicadores, cola sin asignar, actividad reciente, carga del
+  equipo, asignación de responsables y cambio de estado.
+- Estados: nueva -> abierta -> en progreso -> resuelta.
+- Prioridades: baja, media, alta.
+- La bandeja marca las conversaciones sin leer y muestra el contador por rol.
+
+
+ALMACENAMIENTO (IMPORTANTE)
+Esta versión es una DEMOSTRACIÓN FUNCIONAL. Las cuentas y conversaciones se
+guardan en localStorage del navegador con la clave "pegayo.portal.v1" y la
+sesión en sessionStorage ("pegayo.sesion.v1"). No hay servidor: dos personas en
+dispositivos distintos no comparten datos.
+
+Para uso real (multiusuario, notificaciones reales, historial central) hay que
+conectar el portal a un backend con autenticación y base de datos. La estructura
+de js/data.js ya separa la lógica de negocio para sustituir la persistencia sin
+reescribir la interfaz. El presupuesto de infraestructura está en:
+  ~/Documentos/Pegayo/PRESUPUESTO-COSTOS.md
+  ~/Documentos/Pegayo/Presupuesto-PAGAYO.xlsx
+
+
+PUBLICACIÓN EN GITHUB PAGES
+Sube los archivos manteniendo la estructura (incluidas las carpetas css/ y js/).
+GitHub Pages sirve los módulos ES correctamente por HTTP. Si actualizas CSS o JS
+y no ves el cambio, espera unos minutos o añade ?v=2 a la URL: Pages cachea
+recursos unos 10 minutos.
+
+Los datos del portal NO se publican en el repositorio: viven en el navegador de
+cada visitante.
+
+
+ENLACES DE AFILIADO
+Los botones de Open English, EF English Live, Babbel y Busuu llevan a sus sitios
+oficiales. Sustituye cada href de .affiliate-link por tu URL de afiliado cuando
+estén aprobadas, manteniendo rel="sponsored noopener".
+
+
+CONTENIDO
+Los textos son descriptivos y generales. No se publican precios, descuentos,
+comisiones, rankings ni testimonios inventados. Verifica características y
+disponibilidad para Perú antes de añadir afirmaciones específicas.
+
+
+IDENTIDAD PEGAYO
+- Nombre de marca: PEGAYO
 - Eslogan: Conectamos personas con oportunidades
 - Azul marino: #0B2D52
 - Verde natural: #7CB342
 - Celeste: #6EC1D6
 - Rojo coral: #E74C3C
 - Crema: #F8F7F1
-El logotipo se encuentra en pagayo-logo.png.
+El logotipo se encuentra en pegayo-logo.png.
 
-PALETA EN EL CSS (style.css, bloque :root)
+PALETA EN EL CSS (bloque :root de style.css y css/portal.css)
 La página usa únicamente los cinco códigos de la paleta oficial, más blanco.
 Cualquier variación de tono se obtiene con transparencia de esos mismos colores.
 
@@ -39,10 +118,13 @@ Cualquier variación de tono se obtiene con transparencia de esos mismos colores
   --crema: #F8F7F1  -> fondos de sección y áreas amplias
 
 Para cambiar la marca en el futuro basta con editar los valores del bloque :root
-al inicio de style.css; el resto del diseño los hereda.
+al inicio de cada hoja de estilos; el resto del diseño los hereda.
+
 
 ACCESIBILIDAD
 - El énfasis verde de los títulos sobre fondo claro se aplica como subrayado,
   no como color de texto, para conservar el contraste del azul marino.
 - El verde #7CB342 sobre crema tiene poco contraste para texto pequeño; se usa
   en iconos, líneas y palabras sueltas de gran tamaño, no en párrafos.
+- El portal usa etiquetas con texto (no solo color) para estados y prioridades,
+  foco visible, navegación por teclado y menú móvil con aria-expanded.
