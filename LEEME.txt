@@ -17,6 +17,9 @@ ARCHIVOS
 - css/portal.css: estilos del portal.
 - js/data.js: capa de datos pura (catálogo, cuentas, conversaciones, filtros,
   indicadores, persistencia). Sin DOM, reutilizable en Node y navegador.
+- js/ui.js: formato de fechas, etiquetas de estado/prioridad, avisos y escape
+  de texto.
+- js/sesion.js: persistencia del identificador de sesión en sessionStorage.
 - js/portal.js: interfaz del portal sobre js/data.js (rutas por hash, roles,
   notificaciones, formularios).
 - tests/data.test.mjs: pruebas de la capa de datos (12 casos).

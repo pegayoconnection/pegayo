@@ -24,8 +24,19 @@ import {
   ETIQUETAS_ESTADO,
   ETIQUETAS_PRIORIDAD,
 } from './data.js';
+import {
+  esc,
+  iniciales,
+  fechaCorta,
+  fechaMensaje,
+  fechaLarga,
+  chipEstado,
+  chipPrioridad,
+  toast,
+  mensajeError,
+} from './ui.js';
+import { sesionGuardada, recordarSesion, olvidarSesion } from './sesion.js';
 
-const CLAVE_SESION = 'pegayo.sesion.v1';
 const almacen = safeStorage();
 let db = load(almacen);
 let usuario = null;
@@ -49,88 +60,8 @@ function safeStorage() {
   }
 }
 
-const esc = (texto) =>
-  String(texto ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-
-const iniciales = (nombre) =>
-  String(nombre || '?')
-    .trim()
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((p) => p[0]?.toUpperCase() || '')
-    .join('');
-
 const usuarioPorId = (id) => db.usuarios.find((u) => u.id === id) || null;
 const solucionPorId = (id) => db.soluciones.find((s) => s.id === id) || null;
-
-function fechaCorta(iso) {
-  const ms = Date.parse(iso);
-  if (!Number.isFinite(ms)) return '';
-  const delta = Date.now() - ms;
-  if (delta < 60e3) return 'ahora';
-  if (delta < 60 * 60e3) return `hace ${Math.round(delta / 60e3)} min`;
-  if (delta < 24 * 60 * 60e3) return `hace ${Math.round(delta / 36e5)} h`;
-  if (delta < 7 * 24 * 60 * 60e3) return `hace ${Math.round(delta / 864e5)} d`;
-  return new Intl.DateTimeFormat('es-PE', { day: '2-digit', month: 'short' }).format(ms);
-}
-
-function fechaMensaje(iso) {
-  const ms = Date.parse(iso);
-  if (!Number.isFinite(ms)) return '';
-  return new Intl.DateTimeFormat('es-PE', {
-    day: '2-digit',
-    month: 'short',
-    hour: '2-digit',
-    minute: '2-digit',
-  }).format(ms);
-}
-
-function fechaLarga(iso) {
-  const ms = Date.parse(iso);
-  if (!Number.isFinite(ms)) return '—';
-  return new Intl.DateTimeFormat('es-PE', {
-    day: '2-digit',
-    month: 'long',
-    year: 'numeric',
-    hour: '2-digit',
-    minute: '2-digit',
-  }).format(ms);
-}
-
-const chipEstado = (estado) =>
-  `<span class="etiqueta-estado estado-${estado}">${esc(ETIQUETAS_ESTADO[estado] || estado)}</span>`;
-
-const chipPrioridad = (prioridad) =>
-  `<span class="etiqueta-prio prio-${prioridad}">${esc(ETIQUETAS_PRIORIDAD[prioridad] || prioridad)}</span>`;
-
-function toast(texto) {
-  const nodo = $('#toast');
-  nodo.textContent = texto;
-  nodo.classList.add('visible');
-  window.clearTimeout(toast.t);
-  toast.t = window.setTimeout(() => nodo.classList.remove('visible'), 2600);
-}
-
-const ERRORES = {
-  credenciales_invalidas: 'Correo o contraseña incorrectos. Revisa tus datos.',
-  nombre_invalido: 'Escribe tu nombre para continuar.',
-  correo_invalido: 'Ese correo no parece válido. Usa el formato nombre@dominio.com',
-  correo_en_uso: 'Ya existe una cuenta con ese correo. Inicia sesión.',
-  clave_corta: 'La contraseña debe tener al menos 6 caracteres.',
-  asunto_invalido: 'El asunto necesita al menos 5 caracteres.',
-  mensaje_invalido: 'El mensaje necesita al menos 10 caracteres.',
-  solucion_invalida: 'Elige una solución de la lista.',
-  conversacion_no_encontrada: 'Esa conversación ya no está disponible.',
-  trabajador_invalido: 'Elige un miembro del equipo válido.',
-  estado_invalido: 'Ese estado no es válido.',
-};
-
-const mensajeError = (codigo) => ERRORES[codigo] || 'No pudimos completar la acción. Inténtalo otra vez.';
 
 function guardar() {
   save(almacen, db);
@@ -141,23 +72,13 @@ function guardar() {
 /* ------------------------------------------------------------------ */
 
 function leerSesion() {
-  try {
-    const crudo = window.sessionStorage.getItem(CLAVE_SESION);
-    if (!crudo) return null;
-    const { id } = JSON.parse(crudo);
-    return usuarioPorId(id) ? id : null;
-  } catch {
-    return null;
-  }
+  const id = sesionGuardada();
+  return id && usuarioPorId(id) ? id : null;
 }
 
 function abrirSesion(usuarioId) {
   usuario = usuarioPorId(usuarioId);
-  try {
-    window.sessionStorage.setItem(CLAVE_SESION, JSON.stringify({ id: usuarioId }));
-  } catch {
-    /* sesión solo en memoria */
-  }
+  recordarSesion(usuarioId);
   $('#auth').hidden = true;
   $('#app').hidden = false;
   const partes = usuario.nombre.split(/\s+/);
@@ -172,11 +93,7 @@ function abrirSesion(usuarioId) {
 
 function cerrarSesion() {
   usuario = null;
-  try {
-    window.sessionStorage.removeItem(CLAVE_SESION);
-  } catch {
-    /* nada que limpiar */
-  }
+  olvidarSesion();
   $('#app').hidden = true;
   $('#auth').hidden = false;
   history.replaceState(null, '', window.location.pathname);
@@ -858,6 +775,7 @@ function iniciar() {
     else abrirMenu();
   });
   $('#overlay').addEventListener('click', cerrarMenu);
+  $('#cerrar-menu').addEventListener('click', cerrarMenu);
   $('#salir').addEventListener('click', cerrarSesion);
 
   window.addEventListener('hashchange', () => {
