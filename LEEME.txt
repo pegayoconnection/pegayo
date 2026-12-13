@@ -27,3 +27,22 @@ IDENTIDAD PAGAYO
 - Rojo coral: #E74C3C
 - Crema: #F8F7F1
 El logotipo se encuentra en pagayo-logo.png.
+
+PALETA EN EL CSS (style.css, bloque :root)
+La página usa únicamente los cinco códigos de la paleta oficial, más blanco.
+Cualquier variación de tono se obtiene con transparencia de esos mismos colores.
+
+  --azul:  #0B2D52  -> textos, títulos, botón principal, barra de anuncio, footer
+  --verde: #7CB342  -> acentos: subrayados, iconos, botones secundarios, cifras
+  --cielo: #6EC1D6  -> detalles: enlaces sobre azul, viñetas, fondos suaves
+  --coral: #E74C3C  -> toques: etiquetas y resaltados puntuales
+  --crema: #F8F7F1  -> fondos de sección y áreas amplias
+
+Para cambiar la marca en el futuro basta con editar los valores del bloque :root
+al inicio de style.css; el resto del diseño los hereda.
+
+ACCESIBILIDAD
+- El énfasis verde de los títulos sobre fondo claro se aplica como subrayado,
+  no como color de texto, para conservar el contraste del azul marino.
+- El verde #7CB342 sobre crema tiene poco contraste para texto pequeño; se usa
+  en iconos, líneas y palabras sueltas de gran tamaño, no en párrafos.
