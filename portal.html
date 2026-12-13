@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal de conversaciones de pegayo: conectamos lo que buscas con las personas y soluciones que pueden ayudarte.">
+  <meta name="theme-color" content="#0B2D52">
+  <title>Portal | pegayo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portal.css">
+</head>
+<body class="portal">
+
+  <!-- ================= AUTENTICACIÓN ================= -->
+  <section class="auth" id="auth" aria-labelledby="auth-titulo">
+    <div class="auth-lado">
+      <a class="marca" href="index.html" aria-label="pegayo, volver al sitio">
+        <img src="pegayo-logo.png" alt="">
+        <span>pegayo<small>Conectamos personas con oportunidades</small></span>
+      </a>
+
+      <div class="auth-gancho">
+        <span class="etiqueta">Portal de conversaciones</span>
+        <h1 id="auth-titulo">Lo que buscas, <em>conectado</em> con quien puede ayudarte.</h1>
+        <p>Un solo lugar para conversar con nuestro equipo, dar seguimiento a tu caso y encontrar la solución que mejor encaje contigo.</p>
+        <ul class="auth-lista">
+          <li><span class="punto">1</span><span><b>Cuéntanos qué necesitas.</b> Inglés, estudio, trabajo o una solución a medida.</span></li>
+          <li><span class="punto">2</span><span><b>Te conectamos con la persona indicada.</b> Sin vueltas ni intermediarios de más.</span></li>
+          <li><span class="punto">3</span><span><b>Conversamos y damos seguimiento.</b> Todo el historial queda en tu bandeja.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="auth-panel">
+      <div class="auth-caja">
+        <header>
+          <h2 id="auth-modo-titulo">Bienvenido de vuelta</h2>
+          <p id="auth-modo-texto">Ingresa para revisar tus conversaciones y novedades.</p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Acceso o registro">
+          <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="form-login">Ingresar</button>
+          <button type="button" role="tab" id="tab-registro" aria-selected="false" aria-controls="form-registro">Crear cuenta</button>
+        </div>
+
+        <div class="form-error" id="auth-error" role="alert" aria-live="polite"></div>
+
+        <form id="form-login" class="campo" novalidate>
+          <div class="campo">
+            <label for="login-email">Correo electrónico</label>
+            <input id="login-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.pe" required>
+          </div>
+          <div class="campo">
+            <label for="login-password">Contraseña</label>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Tu contraseña" required>
+          </div>
+          <button class="btn btn-verde btn-bloque" type="submit">Entrar al portal</button>
+        </form>
+
+        <form id="form-registro" class="campo" novalidate hidden>
+          <div class="campo">
+            <label for="reg-nombre">Nombre y apellido</label>
+            <input id="reg-nombre" name="nombre" type="text" autocomplete="name" placeholder="Cómo te llamamos" required>
+          </div>
+          <div class="campo">
+            <label for="reg-email">Correo electrónico</label>
+            <input id="reg-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.pe" required>
+          </div>
+          <div class="campo">
+            <label for="reg-password">Contraseña</label>
+            <input id="reg-password" name="password" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" required>
+            <span class="pista">Mínimo 6 caracteres. En esta demo se guarda en tu navegador.</span>
+          </div>
+          <button class="btn btn-verde btn-bloque" type="submit">Crear mi cuenta</button>
+        </form>
+
+        <div class="demo-cuentas">
+          <h3>Cuentas de demostración</h3>
+          <p>Toca una cuenta para completar el acceso y conocer cada vista.</p>
+          <div class="demo-fila">
+            <button type="button" data-demo="cliente"><b>Cliente</b><span>camila@correo.pe</span></button>
+            <button type="button" data-demo="trabajador"><b>Equipo</b><span>valeria@pegayo.pe</span></button>
+            <button type="button" data-demo="admin"><b>Admin</b><span>admin@pegayo.pe</span></button>
+          </div>
+        </div>
+
+        <p class="nota"><span>ⓘ</span><span><b>Prototipo funcional.</b> Las cuentas y conversaciones se guardan solo en este navegador. Para uso real con varias personas se conecta a un backend (ver <a href="LEEME.txt">LEEME</a>).</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= APLICACIÓN ================= -->
+  <div class="app" id="app" hidden>
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar" aria-label="Navegación del portal">
+      <a class="marca" href="#/bandeja">
+        <img src="pegayo-logo.png" alt="">
+        <span>pegayo<small>Portal de conversaciones</small></span>
+      </a>
+      <div>
+        <div class="nav-rol" id="nav-rol">Espacio de trabajo</div>
+        <nav class="nav" id="nav"></nav>
+      </div>
+      <div class="sidebar-pie">
+        <a href="index.html">← Volver al sitio</a>
+        <p class="aviso-demo"><b>Demo local.</b> Los datos viven en este navegador. Conecta un backend para uso multiusuario.</p>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icono-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <div>
+          <div class="migas" id="migas">Portal</div>
+          <h1 id="titulo-vista">Bandeja</h1>
+        </div>
+        <div class="topbar-der">
+          <div class="usuario-chip">
+            <span class="avatar" id="avatar">PG</span>
+            <span><b id="nombre-usuario">—</b><span id="rol-usuario">—</span></span>
+          </div>
+          <button class="btn btn-linea btn-sm" id="salir" type="button">Salir</button>
+        </div>
+      </header>
+
+      <main class="contenido" id="vista" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/portal.js"></script>
+</body>
+</html>
