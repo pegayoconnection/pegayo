@@ -14,8 +14,8 @@
 
   --linea:rgba(11,45,82,.12);
   --linea-fuerte:rgba(11,45,82,.22);
-  --texto-suave:rgba(11,45,82,.66);
-  --texto-tenue:rgba(11,45,82,.48);
+  --texto-suave:rgba(11,45,82,.74);
+  --texto-tenue:rgba(11,45,82,.64);
   --sombra:0 18px 40px rgba(11,45,82,.12);
   --sombra-suave:0 6px 18px rgba(11,45,82,.08);
   --radio:16px;
@@ -412,8 +412,8 @@ select.filtro {
   .contenido { padding:16px 14px 32px; }
   .topbar { padding:11px 14px; }
   .usuario-chip span { display:none; }
-  .fila { grid-template-columns:1fr; gap:10px; }
-  .fila-der { justify-items:start; grid-auto-flow:column; align-items:center; }
+  .fila { grid-template-columns:1fr; gap:10px; position:relative; }
+  .fila-der { display:none; }
   .fila-der span[aria-hidden="true"] { display:none; }
   .fila-ultimo { white-space:normal; }
   .form-grid { grid-template-columns:1fr; }
@@ -421,6 +421,18 @@ select.filtro {
   .mensaje { max-width:88%; }
   .vista-cab { align-items:flex-start; }
   .acciones .btn { flex:1 1 auto; }
+  .marca-nueva {
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    padding:2px 8px;
+    border-radius:999px;
+    background:rgba(124,179,66,.16);
+    color:var(--azul);
+    font-size:10.5px;
+    font-weight:800;
+    letter-spacing:.03em;
+  }
 }
 
 @media (prefers-reduced-motion:reduce) {

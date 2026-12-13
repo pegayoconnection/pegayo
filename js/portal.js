@@ -301,6 +301,7 @@ function filaConversacion(conv) {
       <div class="fila-principal">
         <div class="fila-titulo">
           <h3>${esc(conv.asunto)}</h3>
+          ${sinLeer ? '<span class="marca-nueva">Sin leer</span>' : ''}
           ${chipEstado(conv.estado)}
           ${conv.prioridad === 'alta' ? chipPrioridad('alta') : ''}
         </div>
