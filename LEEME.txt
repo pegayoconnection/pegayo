@@ -11,6 +11,10 @@ ARCHIVOS
 - index.html: landing pública (posición de conectora, soluciones, plataformas,
   beneficios, preguntas frecuentes).
 - style.css: estilos de la landing; paleta centralizada en :root.
+- index-variante.html: la misma landing con otra paleta de color (variante de
+  prueba). No reemplaza a index.html ni altera la versión oficial.
+- style-variante.css: hoja de estilos de la variante; misma estructura que
+  style.css, solo cambian los colores.
 - script.js: menú móvil, filtros de plataformas y navegación suave.
 - portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
   panel administrativo).
@@ -122,6 +126,28 @@ Cualquier variación de tono se obtiene con transparencia de esos mismos colores
 
 Para cambiar la marca en el futuro basta con editar los valores del bloque :root
 al inicio de cada hoja de estilos; el resto del diseño los hereda.
+
+
+VARIANTE DE COLOR (index-variante.html + style-variante.css)
+Es la misma landing, con el mismo contenido y estructura, pero con una paleta
+alterna de siete colores:
+
+  --azul:   #164B5A  -> textos, títulos, botón principal, CTA
+  --musgo:  #285B43  -> barra de anuncio, footer, kickers sobre fondo claro
+  --salvia: #8BAA83  -> bordes y separadores suaves
+  --cielo:  #63B6C9  -> detalles y enlaces sobre fondo oscuro
+  --coral:  #E85B45  -> etiquetas y resaltados puntuales
+  --verde:  #A8C957  -> acentos (subrayados, iconos, botón secundario)
+  --crema:  #F2E8D8  -> fondos de sección y áreas amplias
+
+La variante se abre en /index-variante.html, lleva meta robots noindex y en la
+barra superior incluye el enlace "Variante de color · ver oficial" para volver a
+index.html. Para retirarla, borra ambos archivos (index-variante.html y
+style-variante.css); la página oficial no depende de ellos.
+
+Si quieres convertir la variante en la versión definitiva, copia los valores del
+bloque :root de style-variante.css sobre el de style.css y revisa los detalles
+de la sección "Acentos propios de la variante" al final de la hoja.
 
 
 ACCESIBILIDAD
