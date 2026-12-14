@@ -1620,3 +1620,155 @@ a:hover {
     border-left: 0;
   }
 }
+
+
+/* ============================================================
+   PROTAGONISMO DEL CORAL
+   El coral deja de ser un detalle: ahora firma el titular, los
+   pasos, la plataforma destacada y el cierre de la página.
+   Regla de contraste: el coral solo va como fondo o como texto
+   grande; sobre crema se usa musgo para textos pequeños.
+   ============================================================ */
+
+/* 1. El subrayado del titular pasa de lima a coral. */
+.hero h1 em,
+.choose-copy h2 em {
+  background: linear-gradient(transparent 62%, rgba(232, 91, 69, .32) 62%);
+}
+
+/* 2. Signo de "Hola!" y sticker de la tarjeta del hero. */
+.hello-word span {
+  color: var(--coral);
+}
+
+.hero-sticker {
+  background: var(--coral);
+  color: var(--blanco);
+}
+
+.hero-sticker span {
+  color: var(--blanco);
+}
+
+/* 3. Botón principal con sombra cálida: mismo contraste, más coral. */
+.button-lime {
+  box-shadow: 0 14px 30px rgba(232, 91, 69, .26);
+}
+
+/* 4. Pasos numerados: disco coral (el número es decorativo). */
+.choose-number {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--coral);
+  color: var(--blanco);
+  font: 800 13px Manrope, sans-serif;
+  padding: 0;
+}
+
+.choose-symbol {
+  color: var(--coral);
+}
+
+/* 5. Iconos de beneficios en coral. */
+.benefit-icon {
+  background: rgba(232, 91, 69, .13);
+  color: var(--coral);
+}
+
+/* 6. Plataforma destacada: borde coral y velo cálido. */
+.platform-card.featured {
+  border-color: var(--coral);
+  background: linear-gradient(180deg, rgba(232, 91, 69, .06), var(--blanco) 42%);
+}
+
+/* 7. Cierre: banda coral a todo el ancho con tarjeta blanca. */
+.cta-section {
+  background: var(--coral);
+}
+
+.cta-inner {
+  background: var(--blanco);
+  color: var(--azul);
+  border-radius: 20px;
+  padding: 38px 40px;
+  overflow: hidden;
+  box-shadow: 0 26px 60px rgba(22, 75, 90, .22);
+}
+
+.cta-inner .section-kicker {
+  color: var(--musgo);
+}
+
+.cta-inner h2 {
+  color: var(--azul);
+}
+
+.cta-inner h2 em {
+  color: var(--coral);
+}
+
+.cta-inner p {
+  color: rgba(22, 75, 90, .7);
+}
+
+.cta-doodle {
+  top: 6px;
+  right: 34px;
+  font-size: 58px;
+  color: rgba(232, 91, 69, .13);
+}
+
+.cta-doodle span {
+  color: rgba(232, 91, 69, .30);
+}
+
+/* 8. Separadores, pie y detalles. */
+.intro-strip {
+  border-bottom: 2px solid rgba(232, 91, 69, .45);
+}
+
+.site-footer {
+  border-top: 4px solid var(--coral);
+}
+
+.orbit-b {
+  border-color: rgba(232, 91, 69, .35);
+}
+
+.proof-avatars span:nth-child(2) {
+  background: rgba(232, 91, 69, .3);
+}
+
+/* El sticker del hero estrena sombra azul: la lima chocaba con el coral. */
+.hero-sticker {
+  box-shadow: 5px 6px 0 var(--azul);
+}
+
+@media (max-width: 980px) {
+  .cta-doodle {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .cta-inner {
+    padding: 26px 22px;
+    border-radius: 16px;
+  }
+}
+
+/* 9. El halo del hero pasa de lima a coral: es la mancha de color
+   mas grande de la pagina y ahora pertenece al acento calido. */
+.glow-one {
+  background: rgba(232, 91, 69, .17);
+  opacity: .7;
+}
+
+/* Franja inferior del hero con velo calido y filete coral. */
+.hero-bottom {
+  border-top: 2px solid rgba(232, 91, 69, .45);
+  background: linear-gradient(180deg, rgba(232, 91, 69, .05), rgba(255, 255, 255, 0));
+}

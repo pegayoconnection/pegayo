@@ -139,8 +139,22 @@ alterna de siete colores:
   --coral:  #E85B45  -> señal de atención: etiqueta "Para clases en vivo",
              números de paso, signos de la FAQ, aviso de afiliado y el
              signo del CTA
-  --verde:  #A8C957  -> acentos (subrayados, iconos, botón secundario)
+  --verde:  #A8C957  -> acentos: botón principal y detalles
   --crema:  #F2E8D8  -> fondos de sección y áreas amplias
+
+Protagonismo del coral (bloque final de style-variante.css)
+El coral ya no es solo un detalle; marca el recorrido de la página:
+  - subraya el titular del hero y el de "cómo conectamos"
+  - el signo de "Hola!" y el sticker "LET'S CONNECT"
+  - discos numerados de los cuatro pasos y sus flechas
+  - iconos de la sección de beneficios
+  - borde y velo de la plataforma destacada
+  - banda de cierre del CTA, con tarjeta blanca y "hola!" de marca de agua
+  - halo grande del hero, filete del intro y línea superior del pie
+Regla de contraste: el coral va como fondo o como texto grande. Sobre crema
+los textos pequeños se quedan en musgo, porque el coral no alcanza el
+contraste mínimo. Los pasos numerados y el sticker llevan aria-hidden porque
+son decorativos.
 
 La variante se abre en /index-variante.html, lleva meta robots noindex y en la
 barra superior incluye el enlace "Variante de color · ver oficial" para volver a
