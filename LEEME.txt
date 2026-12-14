@@ -136,7 +136,9 @@ alterna de siete colores:
   --musgo:  #285B43  -> barra de anuncio, footer, kickers sobre fondo claro
   --salvia: #8BAA83  -> bordes y separadores suaves
   --cielo:  #63B6C9  -> detalles y enlaces sobre fondo oscuro
-  --coral:  #E85B45  -> etiquetas y resaltados puntuales
+  --coral:  #E85B45  -> señal de atención: etiqueta "Para clases en vivo",
+             números de paso, signos de la FAQ, aviso de afiliado y el
+             signo del CTA
   --verde:  #A8C957  -> acentos (subrayados, iconos, botón secundario)
   --crema:  #F2E8D8  -> fondos de sección y áreas amplias
 

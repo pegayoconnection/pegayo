@@ -1559,6 +1559,42 @@ a:hover {
   border-bottom: 1px solid rgba(139, 170, 131, .45);
 }
 
+/* Hilo coral: el acento cálido señala atención, paso y aviso. */
+.eyebrow-dot,
+.live-dot {
+  background: var(--coral);
+  box-shadow: 0 0 0 4px rgba(232, 91, 69, .18);
+}
+
+.hero-bottom i {
+  background: var(--coral);
+}
+
+.platform-ribbon {
+  background: var(--coral);
+  color: var(--blanco);
+}
+
+.choose-number {
+  color: var(--coral);
+}
+
+.faq-list summary span {
+  color: var(--coral);
+}
+
+.affiliate-note span {
+  color: var(--coral);
+}
+
+.hero-sticker span {
+  color: var(--coral);
+}
+
+.cta-doodle span {
+  color: var(--coral);
+}
+
 /* Aviso de variante: enlace discreto dentro de la barra superior. */
 .announcement .variante-aviso {
   display: inline-block;
