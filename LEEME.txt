@@ -166,9 +166,11 @@ degradado cubre la mitad izquierda (opaco hasta ~48% del ancho).
 
 
 TARJETAS DE SOLUCIONES (UNA CONEXIÓN QUE ABRE CAMINOS)
-Debajo del titular de la sección .intro-strip va .track-grid con cinco
-tarjetas: Formación profesional, Especialización profesional, Desarrollo
-profesional, Habilidades profesionales y Soluciones empresariales.
+Debajo del titular de la sección .intro-strip va la categoría "CURSOS DE
+INGLÉS" (.track-category: rótulo, titular y bajada separados por una línea) y
+después .track-grid con cinco tarjetas: Formación profesional, Especialización
+profesional, Desarrollo profesional, Habilidades profesionales y Soluciones
+empresariales.
   - cada tarjeta es un <article class="track-card"> con la foto, el número de
     rutas (.track-meta), el título, un resumen y el botón "Ver detalles"
   - el botón lleva data-track="clave" y abre el <dialog class="track-modal"> con
@@ -176,6 +178,8 @@ profesional, Habilidades profesionales y Soluciones empresariales.
   - el modal se abre con showModal(), se cierra con la ✕, con Escape o con un
     clic fuera de la tarjeta, y termina con el botón al portal
   - cinco columnas en escritorio, tres hasta 1180 px y dos en móvil
+  - los botones de todo el sitio (.button) usan border-radius: 999px, es decir
+    pastilla; la ✕ del modal es un círculo
   - la imagen es la misma en las cinco tarjetas y va con alt="" (decorativa)
 Para cambiar los textos basta editar las listas dentro de cada <dialog>.
 
