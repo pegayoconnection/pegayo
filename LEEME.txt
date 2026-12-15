@@ -198,7 +198,12 @@ Para cambiar los textos basta editar las listas dentro de cada <dialog>.
 TESTIMONIOS
 La sección de testimonios va antes del bloque de beneficios. Cada
 testimonio es una tarjeta <figure class="testimonial-card"> con la foto, la
-cita, el nombre y el cargo:
+cita, el nombre y el cargo.
+
+Los dos testimonios aparecen uno al lado del otro en línea horizontal
+(sobre dos columnas en escritorio y apilados en móvil). Cada tarjeta tiene la
+foto arriba y el texto/autor abajo. El número de columnas cambia automatico a
+una en móviles y pantallas menores a 980 px.
 
   - fotografía vertical, mínimo 800 px de ancho, guardada en assets/images/
   - cita literal de la persona, sin retoques ni frases añadidas
