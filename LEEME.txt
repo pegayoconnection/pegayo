@@ -230,6 +230,9 @@ la estructura de Global Office pero con la paleta de pegayo:
   - columna derecha: formulario con Nombre completo, Correo electrónico y
     Mensaje, y el botón "Enviar Mensaje"
   - dos columnas en escritorio y una en pantallas menores a 980 px
+  - el fondo de la sección es el crema --crema (#F2E8D8), el mismo de
+    TESTIMONIOS, y el cuadro del formulario usa #f5f7f4, el mismo de las
+    preguntas frecuentes; los campos van en blanco
 
 El formulario NO tiene backend. Al enviar, script.js valida los tres campos y
 el formato del correo; si todo está bien abre el cliente de correo del
