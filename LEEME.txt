@@ -11,9 +11,12 @@ ARCHIVOS
 - index.html: landing pública (posición de conectora, soluciones, testimonios,
   beneficios, preguntas frecuentes).
 - style.css: estilos de la landing; paleta centralizada en :root.
-- resenas/resena-1.jpeg: fotografía del testimonio de Marco Álvarez. Las
-  siguientes van como resena-2.jpeg, resena-3.jpeg, etc. (nombres sin tildes
-  ni espacios para que la URL sea segura en cualquier servidor).
+- assets/images/fondo.jpg: foto del hero. Va como fondo de la sección, con un
+  degradado que la difumina hacia la izquierda y deja el texto legible.
+- assets/images/logo-pegayo.png: logotipo.
+- assets/images/resena-1.jpeg y resena-2.jpeg: fotos de los testimonios. Las
+  siguientes van como resena-3.jpeg, resena-4.jpeg... (nombres sin tildes ni
+  espacios para que la URL sea segura en cualquier servidor).
 - script.js: menú móvil y navegación suave.
 - portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
   panel administrativo).
@@ -26,9 +29,9 @@ ARCHIVOS
 - js/portal.js: interfaz del portal sobre js/data.js (rutas por hash, roles,
   notificaciones, formularios).
 - tests/data.test.mjs: pruebas de la capa de datos (12 casos).
-- hero-pegayo.jpeg: imagen principal del hero (personas y oportunidades pegayo).
-- pegayo-logo.png: logotipo.
 - package.json: solo declara "type": "module" y el comando de pruebas.
+- _originales/: material de trabajo (PNG sin comprimir, capturas). Está en
+  .gitignore, así que no se publica.
 
 
 CÓMO PROBAR EN LOCAL
@@ -87,7 +90,7 @@ El sitio se publica desde el repositorio de GitHub con Vercel:
   https://pegayo.vercel.app/
 
 Cada push a la rama main vuelve a desplegar solo, en un minuto aproximadamente.
-Sube los archivos manteniendo la estructura (carpetas css/, js/ y resenas/).
+Sube los archivos manteniendo la estructura (carpetas css/, js/ y assets/images/).
 Vercel distingue mayúsculas, así que los nombres deben coincidir exactamente
 (por eso las fotos no llevan tildes ni espacios). Si actualizas CSS o JS y no
 ves el cambio, añade ?v=2 a la URL para saltar la caché.
@@ -137,12 +140,26 @@ Para cambiar la marca en el futuro basta con editar los valores del bloque :root
 al inicio de cada hoja de estilos; el resto del diseño los hereda.
 
 
+HERO (FOTO DE FONDO)
+La foto es el fondo de la sección .hero, no un bloque aparte:
+  - en escritorio se ve a la derecha y un degradado horizontal de #f8f5ee la
+    difumina hacia la izquierda, donde va el texto
+  - la franja de marca (.hero-bottom) tiene fondo translúcido con desenfoque
+    para que la foto siga detrás
+  - en móvil el fondo se desactiva y la misma foto aparece como banda debajo
+    del texto (.hero-photo): a ese ancho, el texto taparía las caras
+
+Para cambiar la foto basta reemplazar assets/images/fondo.jpg (proporción
+cercana a 2:1). Al hacerlo, revisa que las caras queden a la derecha: el
+degradado cubre la mitad izquierda.
+
+
 TESTIMONIOS
 La sección de testimonios va antes del bloque de beneficios. Cada
 testimonio es una tarjeta <figure class="testimonial-card"> con la foto, la
 cita, el nombre y el cargo:
 
-  - fotografía vertical, mínimo 800 px de ancho, guardada en resenas/
+  - fotografía vertical, mínimo 800 px de ancho, guardada en assets/images/
   - cita literal de la persona, sin retoques ni frases añadidas
   - nombre y cargo reales; si no hay autorización, no se publica
 

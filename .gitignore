@@ -5,3 +5,6 @@ Thumbs.db
 
 # Presupuesto interno (no se publica)
 Presupuesto-*.xlsx
+
+# Originales y material de trabajo (no se publica)
+_originales/
