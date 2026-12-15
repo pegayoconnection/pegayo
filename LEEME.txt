@@ -252,10 +252,19 @@ salvia al pasar el mouse y una línea final con
 El botón flotante de WhatsApp (.wsp-float) queda fijo en la esquina inferior
 derecha en todas las pantallas y abre https://wa.me/51960885901.
 
-El número vive en cinco sitios y hay que cambiarlo en todos: el botón
-flotante, el enlace tel: del pie, el del bloque de contacto, los botones de las
-tarjetas (script.js, constante WHATSAPP) y el texto del pie. El correo aparece
-igual en el pie, en el bloque de contacto y en script.js (destino del mailto).
+El número vive en tres sitios y hay que cambiarlo en todos: la constante
+WHATSAPP de script.js (de ahí salen los botones de WhatsApp), el href del botón
+flotante (.wsp-float) y los enlaces tel: del pie y del bloque de contacto. El
+correo aparece igual en el pie, en el bloque de contacto y en script.js
+(destino del mailto).
+
+Los botones de conversación usan WhatsApp:
+  - el botón principal del hero ("Iniciar una conversación") lleva un mensaje
+    genérico escrito en el atributo data-wa; script.js lo convierte en el
+    enlace de wa.me
+  - los de las tarjetas escriben el nombre de la sección
+  - para añadir otro, copia el botón con su atributo data-wa: el resto lo hace
+    script.js.
 
 
 ACCESIBILIDAD

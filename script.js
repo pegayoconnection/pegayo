@@ -66,19 +66,29 @@ if (contactForm) {
   });
 }
 
-// Cada "Iniciar una conversación" de las tarjetas abre WhatsApp con el nombre
-// de la sección elegida escrito en el mensaje.
+// WhatsApp: número único para todos los enlaces de conversación.
 const WHATSAPP = '51960885901';
+const enlaceWhatsApp = texto => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto);
+const abrirEnOtraPestana = enlace => {
+  enlace.target = '_blank';
+  enlace.rel = 'noopener noreferrer';
+};
+
+// Botones que ya traen su mensaje escrito en el atributo data-wa.
+document.querySelectorAll('[data-wa]').forEach(enlace => {
+  enlace.href = enlaceWhatsApp(enlace.dataset.wa);
+  abrirEnOtraPestana(enlace);
+});
+
+// Cada "Iniciar una conversación" de las tarjetas nombra su sección.
 document.querySelectorAll('.track-modal').forEach(modal => {
   const enlace = modal.querySelector('.track-modal-foot a');
   const titulo = modal.querySelector('h3');
   if (!enlace || !titulo) return;
-  const seccion = titulo.textContent.trim();
   const texto = '¡Hola! Vengo de la página de Pegayo y me interesa la sección «' +
-    seccion + '». ¿Podrían darme más información?';
-  enlace.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto);
-  enlace.target = '_blank';
-  enlace.rel = 'noopener noreferrer';
+    titulo.textContent.trim() + '». ¿Podrían darme más información?';
+  enlace.href = enlaceWhatsApp(texto);
+  abrirEnOtraPestana(enlace);
 });
 
 // Evita que los enlaces internos salten detrás de la navegación fija.
