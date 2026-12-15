@@ -11,21 +11,6 @@ if (menuButton && nav) {
   }));
 }
 
-// Filtrado de plataformas por modalidad.
-const filterButtons = document.querySelectorAll('.filter-chip');
-const platformCards = document.querySelectorAll('.platform-card');
-filterButtons.forEach(button => {
-  button.addEventListener('click', () => {
-    filterButtons.forEach(item => item.classList.remove('active'));
-    button.classList.add('active');
-    const filter = button.dataset.filter;
-    platformCards.forEach(card => {
-      const tags = (card.dataset.tags || '').split(' ');
-      card.hidden = filter !== 'all' && !tags.includes(filter);
-    });
-  });
-});
-
 // Evita que los enlaces internos salten detrás de la navegación fija.
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', event => {

@@ -3,18 +3,18 @@ PEGAYO — SITIO + PORTAL DE CONVERSACIONES
 QUÉ ES ESTE PROYECTO
 pegayo se presenta como una conectora: escucha lo que busca el cliente y lo
 conecta con la solución y la persona indicada (programa de inglés, clases,
-mentoría o plataformas aliadas). El sitio incluye una landing pública y un
+mentoría o un aliado). El sitio incluye una landing pública y un
 portal donde cliente y equipo conversan y dan seguimiento al caso.
 
 
 ARCHIVOS
 - index.html: landing pública (posición de conectora, soluciones, testimonios,
-  plataformas, beneficios, preguntas frecuentes).
+  beneficios, preguntas frecuentes).
 - style.css: estilos de la landing; paleta centralizada en :root.
 - resenas/resena-1.jpeg: fotografía del testimonio de Marco Álvarez. Las
   siguientes van como resena-2.jpeg, resena-3.jpeg, etc. (nombres sin tildes
   ni espacios para que la URL sea segura en cualquier servidor).
-- script.js: menú móvil, filtros de plataformas y navegación suave.
+- script.js: menú móvil y navegación suave.
 - portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
   panel administrativo).
 - css/portal.css: estilos del portal.
@@ -99,12 +99,6 @@ Hay además una copia empaquetada para alojamiento alternativo:
   ~/Escritorio/pegayo-sitio.zip
 
 
-ENLACES DE AFILIADO
-Los botones de Open English, EF English Live, Babbel y Busuu llevan a sus sitios
-oficiales. Sustituye cada href de .affiliate-link por tu URL de afiliado cuando
-estén aprobadas, manteniendo rel="sponsored noopener".
-
-
 CONTENIDO
 Los textos son descriptivos y generales. No se publican precios, descuentos,
 comisiones ni rankings. Los únicos testimonios que aparecen son los que el
@@ -144,7 +138,7 @@ al inicio de cada hoja de estilos; el resto del diseño los hereda.
 
 
 TESTIMONIOS
-La sección de testimonios va antes del comparador de plataformas. Cada
+La sección de testimonios va antes del bloque de beneficios. Cada
 testimonio es una tarjeta <figure class="testimonial-card"> con la foto, la
 cita, el nombre y el cargo:
 
