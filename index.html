@@ -10,8 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/minimal.min.css" integrity="sha512-AScVyyfbmnF5+/z3cJ8y+F1nDNHxU8UuJtHWp0xI5XMxfffzNxjlFbjJjZVzC7jYJ38wFh8pWzsNlScW45zK7w==" crossorigin="anonymous" referrerpolicy="no-referrer"/>>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
@@ -26,6 +25,7 @@
         <a href="#rutas">Rutas</a>
         <a href="#como-funciona">¿Cómo funcionamos?</a>
         <a href="#faq">Preguntas frecuentes</a>
+        <a href="portal.html">Portal</a>
       </nav>
       <a class="button button-small button-dark nav-cta" href="portal.html">Acceder al portal <span>↗</span></a>
     </div>
@@ -207,9 +207,6 @@
         </div>
       </div>
     </section>
-    
-
-
 
     <dialog class="track-modal" id="modal-formacion" aria-labelledby="titulo-formacion">
       <div class="track-modal-head">
@@ -319,128 +316,70 @@
       <div class="track-modal-foot"><a class="button button-lime" href="portal.html">Iniciar una conversación <span>↗</span></a></div>
     </dialog>
   </main>
-    <!-- Section: Contacto -->
-    <section id="contacto" class="py-12 bg-crema">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-                <div>
-                    <h2 class="text-3xl sm:text-4xl font-bold text-azul mb-6">¿Tienes dudas?</h2>
-                    <p class="text-musgo mb-8 leading-relaxed">
-                        Contáctanos y cuéntanos tus requerimientos. Analizaremos juntos el plan que más te conviene.
-                    </p>
-                    <div class="space-y-6">
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 bg-musgo-light text-musgo-dark rounded-lg flex items-center justify-center shrink-0">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div>
-                                <p class="text-sm font-semibold text-azul">Llámanos</p>
-                                <p class="text-musgo">+56 9 7220 9816</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 bg-musgo-light text-musgo-dark rounded-lg flex items-center justify-center shrink-0">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div>
-                                <p class="text-sm font-semibold text-azul">Escríbenos</p>
-                                <p class="text-musgo">globaloffice.oficinavirtual@gmail.com</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <form class="bg-white p-8 rounded-xl border border-musgo/20 shadow-lg" onsubmit="handleContactSubmit(event)">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                            <div>
-                                <label class="block text-sm font-medium text-azul mb-2">Nombre completo</label>
-                                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-white text-azul border border-musgo/20 focus:ring-2 focus:ring-azul focus:border-azul outline-none transition-all">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-azul mb-2">Correo electrónico</label>
-                                <input type="email" required class="w-full px-4 py-3 rounded-xl bg-white text-azul border border-musgo/20 focus:ring-2 focus:ring-azul focus:border-azul outline-none transition-all">
-                            </div>
-                        </div>
-                        <div class="mb-6">
-                            <label class="block text-sm font-medium text-azul mb-2">Mensaje</label>
-                            <textarea required rows="4" class="w-full px-4 py-3 rounded-xl bg-white text-azul border border-musgo/20 focus:ring-2 focus:ring-azul focus:border-azul outline-none transition-all"></textarea>
-                        </div>
-                        <button type="submit" class="w-full bg-azul hover:bg-musgo-dark text-white py-4 rounded-xl font-semibold transition-all shadow-lg hover:shadow-xl">
-                            Enviar Mensaje
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
 
   
   <script src="script.js"></script>
 
-    
     <!-- Footer -->
-    <footer class="bg-azul text-white pt-16 pb-8 border-t border-musgo/10">
+    <footer class="bg-navy-dark text-white pt-16 pb-8 border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                 <div class="col-span-1 md:col-span-2">
                     <div class="flex items-center gap-2 mb-6">
                         <img src="assets/images/logo-pegayo.png" alt="Logo Oficina Virtual" class="w-8 h-8 rounded-lg object-cover border-2 border-white" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                        <div class="w-8 h-8 bg-musgo rounded-lg flex items-center justify-center text-white font-bold hidden">PV</div>
-                        <span class="font-bold text-xl text-white tracking-tight">Pegayo<span class="text-musgo-light">.</span></span>
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold hidden">PV</div>
+                        <span class="font-bold text-xl text-white tracking-tight">Pegayo<span class="text-blue-400">.</span></span>
                     </div>
                     <p class="text-softblue text-sm mb-6 max-w-xs">Oficina Virtual © 2026. Todos los derechos reservados.</p>
                     <div class="flex gap-4">
-                        <a href="https://www.instagram.com/pegayocl" class="text-softblue hover:text-musgo-light transition-colors"><i class="fab fa-instagram"> Visita nuestro perfil de Instagram</i></a>
+                        <a href="https://www.instagram.com/pegayocl" class="text-softblue hover:text-blue-400 transition-colors"><i class="fab fa-instagram"> Visita nuestro perfil de Instagram</i></a>
                     </div>
                 </div>
                 <div>
                     <h4 class="font-bold text-white mb-6">Servicios</h4>
                     <ul class="space-y-3 text-sm text-softblue">
-                        <li><a href="#domicilio" class="hover:text-musgo-light transition-colors">Domicilio Tributario</a></li>
-                        <li><a href="#comercial" class="hover:text-musgo-light transition-colors">Dirección Comercial</a></li>
-                        <li><a href="#correspondencia" class="hover:text-musgo-light transition-colors">Recepción de Correspondencia</a></li>
-                        <li><a href="#salas" class="hover:text-musgo-light transition-colors">Salas de Reuniones</a></li>
-                        <li><a href="#llamadas" class="hover:text-musgo-light transition-colors">Recepción de Llamadas</a></li>
+                        <li><a href="#domicilio" class="hover:text-blue-400 transition-colors">Domicilio Tributario</a></li>
+                        <li><a href="#comercial" class="hover:text-blue-400 transition-colors">Dirección Comercial</a></li>
+                        <li><a href="#correspondencia" class="hover:text-blue-400 transition-colors">Recepción de Correspondencia</a></li>
+                        <li><a href="#salas" class="hover:text-blue-400 transition-colors">Salas de Reuniones</a></li>
+                        <li><a href="#llamadas" class="hover:text-blue-400 transition-colors">Recepción de Llamadas</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-bold text-white mb-6">Empresa</h4>
                     <ul class="space-y-3 text-sm text-softblue">
-                        <li><a href="#planes" class="hover:text-musgo-light transition-colors">Planes</a></li>
-                        <li><a href="#faq" class="hover:text-musgo-light transition-colors">Preguntas Frecuentes</a></li>
-                        <li><a href="#politica" class="hover:text-musgo-light transition-colors">Política de Privacidad</a></li>
-                        <li><a href="#terminos" class="hover:text-musgo-light transition-colors">Términos & Condiciones</a></li>
+                        <li><a href="#planes" class="hover:text-blue-400 transition-colors">Planes</a></li>
+                        <li><a href="#faq" class="hover:text-blue-400 transition-colors">Preguntas Frecuentes</a></li>
+                        <li><a href="#politica" class="hover:text-blue-400 transition-colors">Política de Privacidad</a></li>
+                        <li><a href="#terminos" class="hover:text-blue-400 transition-colors">Términos & Condiciones</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-bold text-white mb-6">Contacto</h4>
                     <ul class="space-y-3 text-sm text-softblue">
                         <li class="flex items-start gap-3">
-                            <i class="fas fa-phone mt-1 text-musgo-light"></i>
+                            <i class="fas fa-phone mt-1 text-blue-400"></i>
                             <span>+56 9 7220 9816</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <i class="fas fa-envelope mt-1 text-musgo-light"></i>
+                            <i class="fas fa-envelope mt-1 text-blue-400"></i>
                             <span>globaloffice.oficinavirtual@gmail.com</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <i class="fas fa-map-marker-alt mt-1 text-musgo-light"></i>
+                            <i class="fas fa-map-marker-alt mt-1 text-blue-400"></i>
                             <span>Ahumada 254 oficina 1012, Santiago Centro</span>
                         </li>
                     </ul>
                 </div>
             </div>
-            <div class="border-t border-musgo/10 pt-8 text-center text-sm text-softblue">
-                <div class="w-12 h-12 bg-musgo rounded-full flex items-center justify-center text-white font-bold mr-4 hidden" id="wsp-btn" onclick="window.open('https://wa.me/56972209816', '_blank')">
+            <div class="border-t border-white/10 pt-8 text-center text-sm text-softblue">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold mr-4 hidden" id="wsp-btn" onclick="window.open('https://wa.me/56972209816', '_blank')">
                     PV
                 </div>
                 <span class="inline-block">Oficina Virtual © 2026 | Dirección Tributaria y Servicios Virtuales para Empresas en Chile</span>
             </div>
         </div>
     </footer>
-
     
     <script>
     // Toggle mobile menu
