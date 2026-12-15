@@ -165,6 +165,17 @@ cercana a 2:1). Al hacerlo, revisa que las caras queden a la derecha: el
 degradado cubre la mitad izquierda (opaco hasta ~48% del ancho).
 
 
+CÓMO FUNCIONA PEGAYO (3 PASOS)
+Después de las tarjetas va la sección .how-section (id="como-funciona"), con
+fondo verde muy claro, rótulo "CÓMO FUNCIONA PEGAYO" y tres pasos numerados:
+  01 Cuéntanos lo que necesitas · 02 Encontramos la opción adecuada ·
+  03 Te acompañamos en el proceso
+Cada paso es un <li class="how-step"> dentro de <ol class="how-steps">: número
+en círculo azul, título y una línea de detalle. Tres columnas en escritorio y
+una en móvil. El menú "¿Cómo funcionamos?" y el enlace "Ver cómo funcionamos"
+del hero apuntan aquí.
+
+
 TARJETAS DE SOLUCIONES (UNA CONEXIÓN QUE ABRE CAMINOS)
 Debajo del titular de la sección .intro-strip va la categoría "CURSOS DE
 INGLÉS" (.track-category: rótulo, titular y bajada separados por una línea) y
