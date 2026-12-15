@@ -201,11 +201,12 @@ testimonio es una tarjeta <figure class="testimonial-card"> con la foto, la
 cita, el nombre y el cargo.
 
 Los dos testimonios aparecen uno al lado del otro en línea horizontal
-(sobre dos columnas en escritorio y apilados en móvil). Cada tarjeta tiene la
-foto arriba y el texto/autor abajo. El número de columnas cambia automatico a
+(sobre dos columnas en escritorio), con la foto a la izquierda y el bloque de
+cita + nombre a la derecha. En móviles y pantallas < 980 px se apilan en una
+sola columna automática.umnas cambia automatico a
 una en móviles y pantallas menores a 980 px.
 
-  - fotografía vertical, mínimo 800 px de ancho, guardada en assets/images/
+  - .testimonial-card usa display:flex; .testimonial-photo tiene flex:0 0 40% (foto fija) y .testimonial-body flex:1 (texto alineado al inicio). La foto es vertical, mínimo 800 px de ancho.
   - cita literal de la persona, sin retoques ni frases añadidas
   - nombre y cargo reales; si no hay autorización, no se publica
 
