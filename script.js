@@ -60,11 +60,26 @@ if (contactForm) {
     const asunto = 'Consulta desde pegayo — ' + nombre;
     const cuerpo = mensaje + '\n\n' + nombre + '\n' + correo;
     aviso('Abrimos tu correo con el mensaje listo para enviar.', 'ok');
-    window.location.href = 'mailto:globaloffice.oficinavirtual@gmail.com' +
+    window.location.href = 'mailto:pegayo.connection@gmail.com' +
       '?subject=' + encodeURIComponent(asunto) +
       '&body=' + encodeURIComponent(cuerpo);
   });
 }
+
+// Cada "Iniciar una conversación" de las tarjetas abre WhatsApp con el nombre
+// de la sección elegida escrito en el mensaje.
+const WHATSAPP = '51960885901';
+document.querySelectorAll('.track-modal').forEach(modal => {
+  const enlace = modal.querySelector('.track-modal-foot a');
+  const titulo = modal.querySelector('h3');
+  if (!enlace || !titulo) return;
+  const seccion = titulo.textContent.trim();
+  const texto = '¡Hola! Vengo de la página de Pegayo y me interesa la sección «' +
+    seccion + '». ¿Podrían darme más información?';
+  enlace.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto);
+  enlace.target = '_blank';
+  enlace.rel = 'noopener noreferrer';
+});
 
 // Evita que los enlaces internos salten detrás de la navegación fija.
 document.querySelectorAll('a[href^="#"]').forEach(link => {

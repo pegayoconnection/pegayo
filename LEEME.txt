@@ -187,7 +187,12 @@ empresariales.
   - el botón lleva data-track="clave" y abre el <dialog class="track-modal"> con
     id="modal-clave", que trae la lista completa de cada programa
   - el modal se abre con showModal(), se cierra con la ✕, con Escape o con un
-    clic fuera de la tarjeta, y termina con el botón al portal
+    clic fuera de la tarjeta, y termina con el botón "Iniciar una
+    conversación", que abre WhatsApp (wa.me/51960885901) en otra pestaña con un
+    mensaje ya escrito que nombra la sección: "¡Hola! Vengo de la página de
+    Pegayo y me interesa la sección «…». ¿Podrían darme más información?".
+    El nombre sale del <h3> de cada ventana; para cambiar el saludo o el
+    número, edita el bloque de WhatsApp en script.js (constante WHATSAPP)
   - cinco columnas en escritorio, tres hasta 1180 px y dos en móvil
   - los botones de todo el sitio (.button) usan border-radius: 999px, es decir
     pastilla; la ✕ del modal es un círculo
@@ -224,9 +229,8 @@ CONTACTO Y PIE DE PÁGINA
 La última sección antes del pie es .contact-section (id="contacto"), copiada de
 la estructura de Global Office pero con la paleta de pegayo:
   - columna izquierda: rótulo CONTACTO, "¿Tienes dudas?", la bajada
-    "Contáctanos y cuéntanos tus requerimientos…", el teléfono +56 9 7220 9816
-    y el correo globaloffice.oficinavirtual@gmail.com (ambos enlazados con
-    tel: y mailto:)
+    "Contáctanos y cuéntanos tus requerimientos…", el teléfono +51 960 885 901
+    y el correo pegayo.connection@gmail.com (ambos enlazados con tel: y mailto:)
   - columna derecha: formulario con Nombre completo, Correo electrónico y
     Mensaje, y el botón "Enviar Mensaje"
   - dos columnas en escritorio y una en pantallas menores a 980 px
@@ -246,8 +250,12 @@ salvia al pasar el mouse y una línea final con
 "Pegayo © 2026 | Conectamos personas con oportunidades".
 
 El botón flotante de WhatsApp (.wsp-float) queda fijo en la esquina inferior
-derecha en todas las pantallas y abre https://wa.me/56972209816.
-Cambia el número en ese enlace y en los del pie y la sección de contacto.
+derecha en todas las pantallas y abre https://wa.me/51960885901.
+
+El número vive en cinco sitios y hay que cambiarlo en todos: el botón
+flotante, el enlace tel: del pie, el del bloque de contacto, los botones de las
+tarjetas (script.js, constante WHATSAPP) y el texto del pie. El correo aparece
+igual en el pie, en el bloque de contacto y en script.js (destino del mailto).
 
 
 ACCESIBILIDAD
