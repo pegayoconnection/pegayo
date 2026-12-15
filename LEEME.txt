@@ -146,6 +146,9 @@ La foto es el fondo de la sección .hero, no un bloque aparte:
     difumina hacia la izquierda, donde va el texto
   - el bloque de texto usa 1280 px de ancho en escritorio y arranca a 80 px del
     borde, para que el titular entre en dos líneas
+  - en escritorio la sección mide el alto de la pantalla menos la cabecera y la
+    franja (tope 880 px), con el texto centrado: el hero llena la pantalla y la
+    franja queda justo al pie, un poco por debajo del inicio de Global Office
   - la franja "UNA RED DE OPORTUNIDADES PARA..." es una sección aparte
     (.opportunity-strip) que ocupa todo el ancho, debajo de la foto
   - en móvil el fondo se desactiva y la misma foto aparece como banda debajo
