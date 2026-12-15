@@ -21,7 +21,7 @@
 .testimonial-photo img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
 .testimonial-body{padding:40px 44px;display:flex;flex-direction:column;justify-content:center;gap:16px}
 .testimonial-tag{display:inline-flex;align-items:center;gap:8px;font-size:9px;font-weight:800;letter-spacing:1.7px;color:var(--musgo)}.testimonial-tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral)}
-.testimonial-quote{margin:0;font-size:15px;line-height:1.9;color:var(--texto)}
+.testimonial-quote{margin:0;font-size:15px;line-height:1.9;color:var(--texto)}.testimonial-quote p{margin:0 0 11px}.testimonial-quote p:last-child{margin:0}
 .testimonial-quote:before{content:"\201C";display:block;font:800 40px/.8 Manrope,sans-serif;color:var(--coral);margin-bottom:9px}
 .testimonial-person{margin:0;padding-top:16px;border-top:1px solid #edf0eb}
 .testimonial-person strong,.testimonial-person small{display:block}
