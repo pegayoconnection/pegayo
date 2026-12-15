@@ -170,10 +170,8 @@ rejilla ya separa varias tarjetas en vertical.
 Los testimonios son reales y los aporta el cliente. No se inventan citas,
 cargos ni resultados.
 
-Estado actual: Marco Álvarez (resena-1.jpeg) va con nombre y cargo; el
-segundo (resena-2.jpeg) figura solo como "Abogada" porque todavía no se
-recibió su nombre. Cuando llegue, se cambia el <strong> y el <small> de esa
-tarjeta; no hay que tocar nada más.
+Estado actual: Marco Álvarez (resena-1.jpeg) y Mariana Pizarro
+(resena-2.jpeg), ambos con nombre y cargo.
 
 
 ACCESIBILIDAD
