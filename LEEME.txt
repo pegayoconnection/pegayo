@@ -267,6 +267,20 @@ Los botones de conversación usan WhatsApp:
     script.js.
 
 
+CABECERA DEL DOCUMENTO
+El <head> lleva la descripción que usan Google y las redes al compartir:
+
+  <meta name="description" content="pegayo conecta lo que buscas con la
+  solución y la persona indicada: programa de inglés, clases, mentoría y
+  oportunidades de crecimiento, con seguimiento en un solo lugar.">
+
+Si ese texto se pega mal, el trozo que sobra aparece como texto visible arriba
+del menú. La descripción debe quedar en UNA sola línea, entre las comillas de
+content, y cerrar con "> antes de <meta name="theme-color">.
+
+El sitio no usa Font Awesome: los iconos son SVG escritos en el propio HTML.
+
+
 ACCESIBILIDAD
 - El coral #E85B45 sobre blanco alcanza 3.5:1: se usa en títulos grandes,
   iconos y botones con texto en blanco de buen tamaño, no en párrafos.
