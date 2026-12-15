@@ -8,13 +8,12 @@ portal donde cliente y equipo conversan y dan seguimiento al caso.
 
 
 ARCHIVOS
-- index.html: landing pública (posición de conectora, soluciones, plataformas,
-  beneficios, preguntas frecuentes).
+- index.html: landing pública (posición de conectora, soluciones, testimonios,
+  plataformas, beneficios, preguntas frecuentes).
 - style.css: estilos de la landing; paleta centralizada en :root.
-- index-variante.html: la misma landing con otra paleta de color (variante de
-  prueba). No reemplaza a index.html ni altera la versión oficial.
-- style-variante.css: hoja de estilos de la variante; misma estructura que
-  style.css, solo cambian los colores.
+- resenas/resena-1.jpeg: fotografía del testimonio de Marco Álvarez. Las
+  siguientes van como resena-2.jpeg, resena-3.jpeg, etc. (nombres sin tildes
+  ni espacios para que la URL sea segura en cualquier servidor).
 - script.js: menú móvil, filtros de plataformas y navegación suave.
 - portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
   panel administrativo).
@@ -27,7 +26,7 @@ ARCHIVOS
 - js/portal.js: interfaz del portal sobre js/data.js (rutas por hash, roles,
   notificaciones, formularios).
 - tests/data.test.mjs: pruebas de la capa de datos (12 casos).
-- course-1.jpg, course-2.jpg, course-3.jpg: imágenes del prototipo original.
+- hero-pegayo.jpeg: imagen principal del hero (personas y oportunidades pegayo).
 - pegayo-logo.png: logotipo.
 - package.json: solo declara "type": "module" y el comando de pruebas.
 
@@ -100,76 +99,62 @@ estén aprobadas, manteniendo rel="sponsored noopener".
 
 CONTENIDO
 Los textos son descriptivos y generales. No se publican precios, descuentos,
-comisiones, rankings ni testimonios inventados. Verifica características y
+comisiones ni rankings. Los únicos testimonios que aparecen son los que el
+cliente aporta con nombre, cargo y autorización; no se inventan. Verifica características y
 disponibilidad para Perú antes de añadir afirmaciones específicas.
 
 
 IDENTIDAD PEGAYO
 - Nombre de marca: PEGAYO
 - Eslogan: Conectamos personas con oportunidades
-- Azul marino: #0B2D52
-- Verde natural: #7CB342
-- Celeste: #6EC1D6
-- Rojo coral: #E74C3C
-- Crema: #F8F7F1
+- Azul petróleo: #164B5A
+- Verde lima: #A8C957
+- Celeste: #63B6C9
+- Coral: #E85B45
+- Crema arena: #F2E8D8
+- Verde musgo: #285B43
+- Verde salvia: #8BAA83
 El logotipo se encuentra en pegayo-logo.png.
 
 PALETA EN EL CSS (bloque :root de style.css y css/portal.css)
-La página usa únicamente los cinco códigos de la paleta oficial, más blanco.
-Cualquier variación de tono se obtiene con transparencia de esos mismos colores.
+La página usa únicamente estos siete códigos, más blanco. Cualquier variación
+de tono se obtiene con transparencia de esos mismos colores.
 
-  --azul:  #0B2D52  -> textos, títulos, botón principal, barra de anuncio, footer
-  --verde: #7CB342  -> acentos: subrayados, iconos, botones secundarios, cifras
-  --cielo: #6EC1D6  -> detalles: enlaces sobre azul, viñetas, fondos suaves
-  --coral: #E74C3C  -> toques: etiquetas y resaltados puntuales
-  --crema: #F8F7F1  -> fondos de sección y áreas amplias
+  --azul:   #164B5A  -> textos, títulos, barra de anuncio, CTA y pie
+  --verde:  #A8C957  -> acentos y detalles de marca
+  --cielo:  #63B6C9  -> apoyos sobre fondo oscuro
+  --coral:  #E85B45  -> acento principal: palabras del titular, botón,
+              iconos, numeros de paso, signos de la FAQ y etiquetas
+  --crema:  #F2E8D8  -> fondos cálidos (testimonios, iconos)
+  --musgo:  #285B43  -> kickers y textos secundarios sobre fondo claro
+  --salvia: #8BAA83  -> bordes suaves y avatares
 
 Para cambiar la marca en el futuro basta con editar los valores del bloque :root
 al inicio de cada hoja de estilos; el resto del diseño los hereda.
 
 
-VARIANTE DE COLOR (index-variante.html + style-variante.css)
-Es la misma landing, con el mismo contenido y estructura, pero con una paleta
-alterna de siete colores:
+TESTIMONIOS
+La sección de testimonios va antes del comparador de plataformas. Cada
+testimonio es una tarjeta <figure class="testimonial-card"> con la foto, la
+cita, el nombre y el cargo:
 
-  --azul:   #164B5A  -> textos, títulos, botón principal, CTA
-  --musgo:  #285B43  -> barra de anuncio, footer, kickers sobre fondo claro
-  --salvia: #8BAA83  -> bordes y separadores suaves
-  --cielo:  #63B6C9  -> detalles y enlaces sobre fondo oscuro
-  --coral:  #E85B45  -> señal de atención: etiqueta "Para clases en vivo",
-             números de paso, signos de la FAQ, aviso de afiliado y el
-             signo del CTA
-  --verde:  #A8C957  -> acentos: botón principal y detalles
-  --crema:  #F2E8D8  -> fondos de sección y áreas amplias
+  - fotografía vertical, mínimo 800 px de ancho, guardada en resenas/
+  - cita literal de la persona, sin retoques ni frases añadidas
+  - nombre y cargo reales; si no hay autorización, no se publica
 
-Protagonismo del coral (bloque final de style-variante.css)
-El coral ya no es solo un detalle; marca el recorrido de la página:
-  - subraya el titular del hero y el de "cómo conectamos"
-  - el signo de "Hola!" y el sticker "LET'S CONNECT"
-  - discos numerados de los cuatro pasos y sus flechas
-  - iconos de la sección de beneficios
-  - borde y velo de la plataforma destacada
-  - banda de cierre del CTA, con tarjeta blanca y "hola!" de marca de agua
-  - halo grande del hero, filete del intro y línea superior del pie
-Regla de contraste: el coral va como fondo o como texto grande. Sobre crema
-los textos pequeños se quedan en musgo, porque el coral no alcanza el
-contraste mínimo. Los pasos numerados y el sticker llevan aria-hidden porque
-son decorativos.
+Para añadir otro, copia el bloque <figure class="testimonial-card"> completo
+dentro de <div class="testimonial-grid"> y cambia foto, cita y datos. La
+rejilla ya separa varias tarjetas en vertical.
 
-La variante se abre en /index-variante.html, lleva meta robots noindex y en la
-barra superior incluye el enlace "Variante de color · ver oficial" para volver a
-index.html. Para retirarla, borra ambos archivos (index-variante.html y
-style-variante.css); la página oficial no depende de ellos.
-
-Si quieres convertir la variante en la versión definitiva, copia los valores del
-bloque :root de style-variante.css sobre el de style.css y revisa los detalles
-de la sección "Acentos propios de la variante" al final de la hoja.
+Los testimonios son reales y los aporta el cliente. No se inventan citas,
+cargos ni resultados.
 
 
 ACCESIBILIDAD
-- El énfasis verde de los títulos sobre fondo claro se aplica como subrayado,
-  no como color de texto, para conservar el contraste del azul marino.
-- El verde #7CB342 sobre crema tiene poco contraste para texto pequeño; se usa
-  en iconos, líneas y palabras sueltas de gran tamaño, no en párrafos.
+- El coral #E85B45 sobre blanco alcanza 3.5:1: se usa en títulos grandes,
+  iconos y botones con texto en blanco de buen tamaño, no en párrafos.
+- Sobre crema el coral baja a 2.9:1; los textos pequeños de esa zona van en
+  musgo #285B43, que sí supera el mínimo.
+- Las fotos de los testimonios llevan texto alternativo con nombre y cargo.
 - El portal usa etiquetas con texto (no solo color) para estados y prioridades,
   foco visible, navegación por teclado y menú móvil con aria-expanded.
