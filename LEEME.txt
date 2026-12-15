@@ -81,14 +81,22 @@ reescribir la interfaz. El presupuesto de infraestructura está en:
   ~/Documentos/Pegayo/Presupuesto-PAGAYO.xlsx
 
 
-PUBLICACIÓN EN GITHUB PAGES
-Sube los archivos manteniendo la estructura (incluidas las carpetas css/ y js/).
-GitHub Pages sirve los módulos ES correctamente por HTTP. Si actualizas CSS o JS
-y no ves el cambio, espera unos minutos o añade ?v=2 a la URL: Pages cachea
-recursos unos 10 minutos.
+PUBLICACIÓN EN VERCEL
+El sitio se publica desde el repositorio de GitHub con Vercel:
+
+  https://pegayo.vercel.app/
+
+Cada push a la rama main vuelve a desplegar solo, en un minuto aproximadamente.
+Sube los archivos manteniendo la estructura (carpetas css/, js/ y resenas/).
+Vercel distingue mayúsculas, así que los nombres deben coincidir exactamente
+(por eso las fotos no llevan tildes ni espacios). Si actualizas CSS o JS y no
+ves el cambio, añade ?v=2 a la URL para saltar la caché.
 
 Los datos del portal NO se publican en el repositorio: viven en el navegador de
 cada visitante.
+
+Hay además una copia empaquetada para alojamiento alternativo:
+  ~/Escritorio/pegayo-sitio.zip
 
 
 ENLACES DE AFILIADO
@@ -117,8 +125,10 @@ IDENTIDAD PEGAYO
 El logotipo se encuentra en pegayo-logo.png.
 
 PALETA EN EL CSS (bloque :root de style.css y css/portal.css)
-La página usa únicamente estos siete códigos, más blanco. Cualquier variación
-de tono se obtiene con transparencia de esos mismos colores.
+La marca se apoya en estos siete códigos, más blanco. Cualquier variación de
+tono se obtiene con transparencia de esos mismos colores. Los grises de apoyo
+(#52676a para texto, #f8f5ee y #f5f7f4 para fondos claros) no son colores de
+marca: solo dan descanso entre secciones.
 
   --azul:   #164B5A  -> textos, títulos, barra de anuncio, CTA y pie
   --verde:  #A8C957  -> acentos y detalles de marca
