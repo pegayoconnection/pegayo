@@ -35,6 +35,37 @@ if (trackButtons.length && trackModals.length) {
   });
 }
 
+// Contacto: sin backend, el formulario arma un correo con los datos.
+const contactForm = document.getElementById('contacto-form');
+if (contactForm) {
+  const nota = document.getElementById('contacto-nota');
+  const aviso = (texto, tipo) => {
+    nota.textContent = texto;
+    nota.className = 'contact-note ' + tipo;
+  };
+  contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const datos = new FormData(contactForm);
+    const nombre = String(datos.get('nombre') || '').trim();
+    const correo = String(datos.get('correo') || '').trim();
+    const mensaje = String(datos.get('mensaje') || '').trim();
+    if (!nombre || !correo || !mensaje) {
+      aviso('Completa tu nombre, tu correo y el mensaje.', 'error');
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
+      aviso('Revisa el correo: parece que falta algo.', 'error');
+      return;
+    }
+    const asunto = 'Consulta desde pegayo — ' + nombre;
+    const cuerpo = mensaje + '\n\n' + nombre + '\n' + correo;
+    aviso('Abrimos tu correo con el mensaje listo para enviar.', 'ok');
+    window.location.href = 'mailto:globaloffice.oficinavirtual@gmail.com' +
+      '?subject=' + encodeURIComponent(asunto) +
+      '&body=' + encodeURIComponent(cuerpo);
+  });
+}
+
 // Evita que los enlaces internos salten detrás de la navegación fija.
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', event => {

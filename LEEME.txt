@@ -19,8 +19,8 @@ ARCHIVOS
 - assets/images/resena-1.jpeg y resena-2.jpeg: fotos de los testimonios. Las
   siguientes van como resena-3.jpeg, resena-4.jpeg... (nombres sin tildes ni
   espacios para que la URL sea segura en cualquier servidor).
-- script.js: menú móvil, navegación suave y apertura de las ventanas
-  emergentes de las tarjetas de soluciones.
+- script.js: menú móvil, navegación suave, apertura de las ventanas
+  emergentes de las tarjetas de soluciones y envío del formulario de contacto.
 - portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
   panel administrativo).
 - css/portal.css: estilos del portal.
@@ -202,9 +202,8 @@ cita, el nombre y el cargo.
 
 Los dos testimonios aparecen uno al lado del otro en línea horizontal
 (sobre dos columnas en escritorio), con la foto a la izquierda y el bloque de
-cita + nombre a la derecha. En móviles y pantallas < 980 px se apilan en una
-sola columna automática.umnas cambia automatico a
-una en móviles y pantallas menores a 980 px.
+cita + nombre a la derecha. En móviles y pantallas menores a 980 px se
+apilan en una sola columna.
 
   - .testimonial-card usa display:flex; .testimonial-photo tiene flex:0 0 40% (foto fija) y .testimonial-body flex:1 (texto alineado al inicio). La foto es vertical, mínimo 800 px de ancho.
   - cita literal de la persona, sin retoques ni frases añadidas
@@ -219,6 +218,33 @@ cargos ni resultados.
 
 Estado actual: Marco Álvarez (resena-1.jpeg) y Mariana Pizarro
 (resena-2.jpeg), ambos con nombre y cargo.
+
+
+CONTACTO Y PIE DE PÁGINA
+La última sección antes del pie es .contact-section (id="contacto"), copiada de
+la estructura de Global Office pero con la paleta de pegayo:
+  - columna izquierda: rótulo CONTACTO, "¿Tienes dudas?", la bajada
+    "Contáctanos y cuéntanos tus requerimientos…", el teléfono +56 9 7220 9816
+    y el correo globaloffice.oficinavirtual@gmail.com (ambos enlazados con
+    tel: y mailto:)
+  - columna derecha: formulario con Nombre completo, Correo electrónico y
+    Mensaje, y el botón "Enviar Mensaje"
+  - dos columnas en escritorio y una en pantallas menores a 980 px
+
+El formulario NO tiene backend. Al enviar, script.js valida los tres campos y
+el formato del correo; si todo está bien abre el cliente de correo del
+visitante (mailto:) con el asunto y el cuerpo ya escritos. El aviso bajo el
+botón (id="contacto-nota") informa qué pasó. Para recibir los mensajes en un
+servidor hay que conectar el formulario a un servicio de envío.
+
+El pie (.site-footer) reproduce el de Global Office: cuatro columnas
+(marca con logo y "Pegayo", Servicios, Empresa y Contacto), enlaces en verde
+salvia al pasar el mouse y una línea final con
+"Pegayo © 2026 | Conectamos personas con oportunidades".
+
+El botón flotante de WhatsApp (.wsp-float) queda fijo en la esquina inferior
+derecha en todas las pantallas y abre https://wa.me/56972209816.
+Cambia el número en ese enlace y en los del pie y la sección de contacto.
 
 
 ACCESIBILIDAD

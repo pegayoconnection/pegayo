@@ -61,7 +61,7 @@
           <p>Sin formularios eternos ni llamadas a ciegas. Abres una conversación, te respondemos con nombre y apellido, y el caso avanza con seguimiento visible.</p>
           <div class="flow-cta">
             <a class="button button-dark" href="portal.html">Abrir mi conversación <span>↗</span></a>
-            <a class="text-link dark-link" href="#soluciones">Ver soluciones <span>↓</span></a>
+            <a class="text-link dark-link" href="#rutas">Ver soluciones <span>↓</span></a>
           </div>
         </div>
         <div class="choose-list">
@@ -315,91 +315,78 @@
       </div>
       <div class="track-modal-foot"><a class="button button-lime" href="portal.html">Iniciar una conversación <span>↗</span></a></div>
     </dialog>
+    <section class="contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">CONTACTO</span>
+          <h2>¿Tienes <em>dudas?</em></h2>
+          <p class="contact-lead">Contáctanos y cuéntanos tus requerimientos. Analizaremos juntos el plan que más te conviene.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.5 9 3.9l1.3 3.4-1.9 1.4a11.4 11.4 0 0 0 5.9 5.9l1.4-1.9 3.4 1.3.4 2.4a2 2 0 0 1-2.1 2.3A15.6 15.6 0 0 1 4.3 5.6 2 2 0 0 1 6.6 3.5Z"/></svg></span>
+              <div><strong>Llámanos</strong><a href="tel:+56972209816">+56 9 7220 9816</a></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg></span>
+              <div><strong>Escríbenos</strong><a href="mailto:globaloffice.oficinavirtual@gmail.com">globaloffice.oficinavirtual@gmail.com</a></div>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contacto-form" novalidate>
+          <div class="contact-fields">
+            <label class="contact-field">Nombre completo<input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre" required></label>
+            <label class="contact-field">Correo electrónico<input type="email" name="correo" autocomplete="email" placeholder="tu@correo.com" required></label>
+          </div>
+          <label class="contact-field">Mensaje<textarea name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea></label>
+          <button type="submit" class="button button-lime contact-submit">Enviar Mensaje <span>&#8599;</span></button>
+          <p class="contact-note" id="contacto-nota" role="status" aria-live="polite">Sin backend: al enviar se abre tu correo con el mensaje listo.</p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  
-  <script src="script.js"></script>
-
-    <!-- Footer -->
-    <footer class="bg-navy-dark text-white pt-16 pb-8 border-t border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-                <div class="col-span-1 md:col-span-2">
-                    <div class="flex items-center gap-2 mb-6">
-                        <img src="assets/images/logo-pegayo.png" alt="Logo Oficina Virtual" class="w-8 h-8 rounded-lg object-cover border-2 border-white" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold hidden">PV</div>
-                        <span class="font-bold text-xl text-white tracking-tight">Pegayo<span class="text-blue-400">.</span></span>
-                    </div>
-                    <p class="text-softblue text-sm mb-6 max-w-xs">Oficina Virtual © 2026. Todos los derechos reservados.</p>
-                    <div class="flex gap-4">
-                        <a href="https://www.instagram.com/pegayocl" class="text-softblue hover:text-blue-400 transition-colors"><i class="fab fa-instagram"> Visita nuestro perfil de Instagram</i></a>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="font-bold text-white mb-6">Servicios</h4>
-                    <ul class="space-y-3 text-sm text-softblue">
-                        <li><a href="#domicilio" class="hover:text-blue-400 transition-colors">Domicilio Tributario</a></li>
-                        <li><a href="#comercial" class="hover:text-blue-400 transition-colors">Dirección Comercial</a></li>
-                        <li><a href="#correspondencia" class="hover:text-blue-400 transition-colors">Recepción de Correspondencia</a></li>
-                        <li><a href="#salas" class="hover:text-blue-400 transition-colors">Salas de Reuniones</a></li>
-                        <li><a href="#llamadas" class="hover:text-blue-400 transition-colors">Recepción de Llamadas</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-white mb-6">Empresa</h4>
-                    <ul class="space-y-3 text-sm text-softblue">
-                        <li><a href="#planes" class="hover:text-blue-400 transition-colors">Planes</a></li>
-                        <li><a href="#faq" class="hover:text-blue-400 transition-colors">Preguntas Frecuentes</a></li>
-                        <li><a href="#politica" class="hover:text-blue-400 transition-colors">Política de Privacidad</a></li>
-                        <li><a href="#terminos" class="hover:text-blue-400 transition-colors">Términos & Condiciones</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-white mb-6">Contacto</h4>
-                    <ul class="space-y-3 text-sm text-softblue">
-                        <li class="flex items-start gap-3">
-                            <i class="fas fa-phone mt-1 text-blue-400"></i>
-                            <span>+56 9 7220 9816</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fas fa-envelope mt-1 text-blue-400"></i>
-                            <span>globaloffice.oficinavirtual@gmail.com</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fas fa-map-marker-alt mt-1 text-blue-400"></i>
-                            <span>Ahumada 254 oficina 1012, Santiago Centro</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-white/10 pt-8 text-center text-sm text-softblue">
-                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold mr-4 hidden" id="wsp-btn" onclick="window.open('https://wa.me/56972209816', '_blank')">
-                    PV
-                </div>
-                <span class="inline-block">Oficina Virtual © 2026 | Dirección Tributaria y Servicios Virtuales para Empresas en Chile</span>
-            </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="#inicio" aria-label="pegayo, inicio"><img src="assets/images/logo-pegayo.png" alt="" class="footer-logo"><span class="footer-word">Pegayo</span></a>
+          <p class="footer-copy">Pegayo © 2026. Todos los derechos reservados.</p>
+          <a class="footer-social" href="https://www.instagram.com/pegayocl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg> Visita nuestro perfil de Instagram</a>
         </div>
-    </footer>
-    
-    <script>
-    // Toggle mobile menu
-    const menuButton = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.nav-links');
-    if (menuButton && nav) {
-      menuButton.addEventListener('click', () => {
-        const isOpen = nav.classList.toggle('open');
-        menuButton.setAttribute('aria-expanded', String(isOpen));
-      });
-      nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-        nav.classList.remove('open');
-        menuButton.setAttribute('aria-expanded', 'false');
-      }));
-    }
-    // WhatsApp float
-    window.addEventListener('load', () => {
-      const wsp = document.getElementById('wsp-btn');
-      if (wsp) wsp.classList.remove('hidden');
-    });
-    </script>
-    </body>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#rutas">Formación profesional</a></li>
+            <li><a href="#rutas">Especialización profesional</a></li>
+            <li><a href="#rutas">Desarrollo profesional</a></li>
+            <li><a href="#rutas">Habilidades profesionales</a></li>
+            <li><a href="#rutas">Soluciones empresariales</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#rutas">Planes</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+            <li><span>Política de Privacidad</span></li>
+            <li><span>Términos &amp; Condiciones</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9 3.9l1.3 3.4-1.9 1.4a11.4 11.4 0 0 0 5.9 5.9l1.4-1.9 3.4 1.3.4 2.4a2 2 0 0 1-2.1 2.3A15.6 15.6 0 0 1 4.3 5.6 2 2 0 0 1 6.6 3.5Z"/></svg><a href="tel:+56972209816">+56 9 7220 9816</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg><a href="mailto:globaloffice.oficinavirtual@gmail.com">globaloffice.oficinavirtual@gmail.com</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Ahumada 254 oficina 1012, Santiago Centro</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal"><span>Pegayo © 2026 | Conectamos personas con oportunidades</span></div>
+    </div>
+  </footer>
+
+  <a class="wsp-float" href="https://wa.me/56972209816" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.8 3.1 15.94c0 2.28.6 4.5 1.73 6.46L3 29l6.78-1.78a12.9 12.9 0 0 0 6.25 1.6h.01c7.13 0 12.93-5.8 12.93-12.94C28.97 8.8 23.17 3 16.04 3Zm0 23.7c-1.9 0-3.77-.51-5.4-1.48l-.39-.23-4.02 1.05 1.08-3.92-.25-.4a10.72 10.72 0 0 1-1.65-5.73c0-5.93 4.83-10.75 10.77-10.75 2.88 0 5.58 1.12 7.61 3.15a10.68 10.68 0 0 1 3.15 7.6c0 5.94-4.83 10.76-10.76 10.76Zm5.9-8.06c-.32-.16-1.9-.94-2.2-1.04-.3-.11-.51-.16-.72.16-.21.32-.83.96-1.02 1.16-.19.2-.37.21-.69.07-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65 0 1.56 1.14 3.07 1.3 3.28.16.21 2.2 3.36 5.33 4.71.74.32 1.32.51 1.77.65.74.24 1.42.2 1.95.12.6-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg></a>
+
+  <script src="script.js"></script>
+</body>
 </html>
