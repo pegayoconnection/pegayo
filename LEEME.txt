@@ -144,8 +144,10 @@ HERO (FOTO DE FONDO)
 La foto es el fondo de la sección .hero, no un bloque aparte:
   - en escritorio se ve a la derecha y un degradado horizontal de #f8f5ee la
     difumina hacia la izquierda, donde va el texto
-  - la franja de marca (.hero-bottom) tiene fondo translúcido con desenfoque
-    para que la foto siga detrás
+  - el bloque de texto usa 1280 px de ancho en escritorio y arranca a 80 px del
+    borde, para que el titular entre en dos líneas
+  - la franja "UNA RED DE OPORTUNIDADES PARA..." es una sección aparte
+    (.opportunity-strip) que ocupa todo el ancho, debajo de la foto
   - en móvil el fondo se desactiva y la misma foto aparece como banda debajo
     del texto (.hero-photo): a ese ancho, el texto taparía las caras
 
