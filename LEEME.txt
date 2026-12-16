@@ -21,6 +21,9 @@ ARCHIVOS
   espacios para que la URL sea segura en cualquier servidor).
 - script.js: menú móvil, navegación suave, apertura de las ventanas
   emergentes de las tarjetas de soluciones y envío del formulario de contacto.
+- links.html: página de enlaces para la biografía de redes sociales (estilo
+  Linktree). Va autocontenida: su CSS vive dentro del archivo y solo necesita
+  el logotipo para funcionar.
 - portal.html: portal de conversaciones (acceso, registro, bandeja, detalle,
   panel administrativo).
 - css/portal.css: estilos del portal.
@@ -103,6 +106,25 @@ cada visitante.
 
 Hay además una copia empaquetada para alojamiento alternativo:
   ~/Escritorio/pegayo-sitio.zip
+
+
+PÁGINA DE ENLACES (BIO DE REDES SOCIALES)
+links.html es una página independiente, pensada para pegar como enlace en
+Instagram, TikTok o cualquier bio:  https://pegayo.vercel.app/links.html
+
+- Muestra el logotipo, el nombre y la bajada de marca, y una lista de botones
+  grandes (uno por sección) que llevan a la landing con ancla directa:
+    #inicio, #nuestra-solucion, #rutas, #como-funciona, #faq
+- El último botón, en color coral, abre WhatsApp con el mensaje ya escrito.
+- Debajo hay tres iconos: WhatsApp, Instagram y correo.
+- Es autocontenida: los estilos están dentro del propio archivo y solo carga
+  la tipografía desde Google Fonts y el logotipo de assets/images/. Si se sube
+  sola a otro hosting, basta copiar links.html y el logotipo.
+- Los enlaces usan el dominio absoluto https://pegayo.vercel.app/. Si el sitio
+  cambia de dominio, hay que reemplazarlo en los seis botones, el pie y las
+  etiquetas og:url / og:image.
+- Para agregar o quitar secciones: duplica un bloque <a class="link-card">,
+  cambia el número (link-num), el texto (link-label) y el ancla del href.
 
 
 CONTENIDO
