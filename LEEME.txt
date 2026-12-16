@@ -158,6 +158,13 @@ IDENTIDAD PEGAYO
 El logotipo es assets/images/logo-pegayo.png (3:2, con el loro, el nombre y la
 bajada "Creamos conexiones con oportunidades reales").
 
+-- Menú navegación: añade un dropdown en "Programas de ingles"
+- El elemento "Programas de ingles" en la barra ahora muestra un menú al pasar el mouse
+- Opción "Persona": enlace a la sección de inicio/principal
+- Opción "Empresa": enlace a la sección de Soluciones empresariales / Directivos firmando convenio
+- Diseño: fondo crema, sombra suave, texto en azul, al pasar el mouse el texto cambia a verde y fondo ligero
+- Visible en escritorio y móvil (en móvil se muestra siempre por tap)
+
 PALETA EN EL CSS (bloque :root de style.css y css/portal.css)
 La marca se apoya en estos siete códigos, más blanco. Cualquier variación de
 tono se obtiene con transparencia de esos mismos colores. Los grises de apoyo

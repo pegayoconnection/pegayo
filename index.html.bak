@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="pegayo conecta lo que buscas con la solución y la persona indicada: programa de inglés, clases, mentoría y oportunidades de crecimiento, con seguimiento en un solo lugar.">
+  <meta name="theme-color" content="#0B2D52">
+  <title>pegayo | Conectamos lo que buscas con lo que puedes lograr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logo-pegayo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="pegayo, inicio">
+        <img src="assets/images/logo-pegayo.png" alt="pegayo — conectamos personas con oportunidades" class="brand-logo">
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#rutas">Programas de ingles</a>
+        <a href="#como-funciona">¿Cómo funcionamos?</a>
+        <a href="#nuestra-solucion">Conocenos</a>
+        <a href="#faq">Preguntas frecuentes</a>
+      </nav>
+      <a class="button button-small button-dark nav-cta" href="#contacto">Contáctanos <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> TENEMOS LOS MEJORES ALIADOS PARA TI</div>
+          <h1>CONECTAMOS TU TALENTO CON <em>NUEVAS OPORTUNIDADES.</em></h1>
+          <p class="hero-lead">No se trata de elegir entre innumerables opciones, sino de encontrar a quien comprenda tus objetivos, identifique la solución adecuada y te acompañe a convertirlos en oportunidades reales de crecimiento.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="https://wa.me/51960885901" target="_blank" rel="noopener" data-wa="¡Hola! Vengo de la página de Pegayo y quiero información sobre sus programas.">Iniciar una conversación <span>↗</span></a>
+            <a class="text-link" href="#como-funciona">Ver cómo funcionamos <span>↓</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo" aria-hidden="true"></div>
+    </section>
+
+    <section class="opportunity-strip" aria-label="Una red de oportunidades para aprender, crecer, conectar y avanzar">
+      <div class="container opportunity-inner">
+        <span>UNA RED DE OPORTUNIDADES PARA</span><div><b>APRENDER</b><i></i><b>CRECER</b><i></i><b>CONECTAR</b><i></i><b>AVANZAR</b></div>
+      </div>
+    </section>
+
+    <section class="flow-section" id="nuestra-solucion">
+      <div class="container choose-grid">
+        <div class="choose-copy">
+          <span class="section-kicker">FORMACIÓN · CONEXIÓN · OPORTUNIDADES</span>
+          <h2>Nuestras soluciones <em>una solución real.</em></h2>
+          <p>Sin formularios eternos ni llamadas a ciegas. Abres una conversación, te respondemos con nombre y apellido, y el caso avanza con seguimiento visible.</p>
+          <div class="flow-cta">
+            <a class="button button-dark" href="portal.html">Abrir mi conversación <span>↗</span></a>
+            <a class="text-link dark-link" href="#rutas">Ver soluciones <span>↓</span></a>
+          </div>
+        </div>
+        <div class="choose-list">
+          <div class="choose-item"><span class="choose-number">01</span><div><h3>Formacion integral</h3><p>Idiomas y programar de aprendizaje.</p></div><span class="choose-symbol">↗</span></div>
+          <div class="choose-item"><span class="choose-number">02</span><div><h3>Especialización profesional</h3><p>Idiomas y formacion por sectores.</p></div><span class="choose-symbol">↗</span></div>
+          <div class="choose-item"><span class="choose-number">03</span><div><h3>Desarrollo profesional</h3><p>Habilidades y crecimiento laboral.</p></div><span class="choose-symbol">↗</span></div>
+          <div class="choose-item"><span class="choose-number">04</span><div><h3>Soluciones empresariales</h3><p>Capacitación para organizadores.</p></div><span class="choose-symbol">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip" id="rutas">
+      <div class="container intro-grid">
+        <div><span class="section-kicker">UNA CONEXIÓN QUE ABRE CAMINOS</span><h2>Las oportunidades están ahí.<br><em>Te ayudamos a encontrarlas.</em></h2></div>
+        <p>Hay cursos, clases, mentores y plataformas por todos lados. El problema no es la oferta: es saber cuál te sirve, con quién hablarlo y cómo darle seguimiento. Eso es lo que hacemos aquí.</p>
+      </div>
+      <div class="container">
+        <div class="track-category">
+          <div>
+            <span class="section-kicker">CATEGORÍA · CURSOS DE INGLÉS</span>
+            <h3>Cinco rutas para dominar el inglés</h3>
+          </div>
+          <p>Del primer nivel al inglés técnico de tu profesión. Abre cada tarjeta para ver el programa completo.</p>
+        </div>
+        <div class="track-grid">
+        <article class="track-card">
+          <img class="track-photo" src="assets/images/modulo1.jpg" alt="Estudiantes caminando por el campus de su universidad" width="1200" height="800" loading="lazy" decoding="async">
+          <div class="track-body">
+            <span class="track-meta">5 rutas</span>
+            <h3>Formación profesional</h3>
+            <p>Inglés desde cero, por niveles, intensivo y preparación de exámenes internacionales.</p>
+            <button type="button" class="button button-outline track-btn" data-track="formacion">Ver detalles <span>↗</span></button>
+          </div>
+        </article>
+        <article class="track-card">
+          <img class="track-photo" src="assets/images/modulo3.jpg" alt="Equipo de logística coordinando operaciones en un puerto" width="1200" height="800" loading="lazy" decoding="async">
+          <div class="track-body">
+            <span class="track-meta">11 rutas</span>
+            <h3>Especialización profesional</h3>
+            <p>Fonética, conversación y inglés técnico para cada industria.</p>
+            <button type="button" class="button button-outline track-btn" data-track="especializacion">Ver detalles <span>↗</span></button>
+          </div>
+        </article>
+        <article class="track-card">
+          <img class="track-photo" src="assets/images/modulo4.jpg" alt="Reunión de negocios frente a un mapa mundial" width="1200" height="800" loading="lazy" decoding="async">
+          <div class="track-body">
+            <span class="track-meta">6 rutas</span>
+            <h3>Desarrollo profesional</h3>
+            <p>English Business: reuniones, negociaciones y presentaciones.</p>
+            <button type="button" class="button button-outline track-btn" data-track="desarrollo">Ver detalles <span>↗</span></button>
+          </div>
+        </article>
+        <article class="track-card">
+          <img class="track-photo" src="assets/images/modulo2.jpg" alt="Profesionales de la salud, la construcción y los negocios" width="1200" height="800" loading="lazy" decoding="async">
+          <div class="track-body">
+            <span class="track-meta">6 rutas</span>
+            <h3>Habilidades profesionales</h3>
+            <p>Competencias para destacar en el entorno laboral.</p>
+            <button type="button" class="button button-outline track-btn" data-track="habilidades">Ver detalles <span>↗</span></button>
+          </div>
+        </article>
+        <article class="track-card">
+          <img class="track-photo" src="assets/images/modulo5.jpg" alt="Directivos de dos empresas firmando un convenio de colaboración" width="1200" height="800" loading="lazy" decoding="async">
+          <div class="track-body">
+            <span class="track-meta">7 rutas</span>
+            <h3>Soluciones empresariales</h3>
+            <p>Programas de inglés corporativo a la medida de cada equipo.</p>
+            <button type="button" class="button button-outline track-btn" data-track="empresas">Ver detalles <span>↗</span></button>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="como-funciona">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">CÓMO FUNCIONA PEGAYO</span><h2>Tres pasos entre tu necesidad y <em>tu formación.</em></h2></div>
+          <p>Escuchamos tu objetivo, elegimos contigo y te acompañamos hasta que empiezas.</p>
+        </div>
+        <ol class="how-steps">
+          <li class="how-step"><span class="how-number">01</span><h3>Cuéntanos lo que necesitas</h3><p>Conocemos tus objetivos personales o las necesidades de tu empresa.</p></li>
+          <li class="how-step"><span class="how-number">02</span><h3>Encontramos la opción adecuada</h3><p>Te conectamos con instituciones y programas que se ajustan a tus necesidades.</p></li>
+          <li class="how-step"><span class="how-number">03</span><h3>Te acompañamos en el proceso</h3><p>Te orientamos para que puedas comenzar tu formación.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="testimonials-section section-pad" id="testimonios">
+      <div class="container">
+        <div class="section-heading centered">
+          <div><span class="section-kicker">TESTIMONIOS</span><h2>Lo que dicen quienes <em>ya conectaron.</em></h2></div>
+          <p>Personas que llegaron buscando algo concreto y salieron con un camino claro: la solución, la institución y el acompañamiento en un solo lugar.</p>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial-card">
+            <div class="testimonial-photo">
+              <img src="assets/images/resena-1.jpeg" alt="Marco Álvarez, gerente comercial de Analítica del Pacífico" width="884" height="1052" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="testimonial-body">
+              <span class="testimonial-tag">TESTIMONIO</span>
+              <blockquote class="testimonial-quote">Por mi trabajo en importaciones, aprender inglés se había vuelto una necesidad para comunicarme mejor con proveedores del extranjero. Gracias a PEGAYO encontré una institución que se ajusta a mis horarios, con profesores disponibles durante todo el día. Me ayudaron a encontrar justo lo que necesitaba para seguir creciendo profesionalmente. ¡Muy buena experiencia!</blockquote>
+              <p class="testimonial-person"><strong>Marco Álvarez</strong><small>Gerente Comercial · Analítica del Pacífico</small></p>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <div class="testimonial-photo">
+              <img src="assets/images/resena-2.jpeg" alt="Abogada, autora del segundo testimonio" width="1116" height="1280" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="testimonial-body">
+              <span class="testimonial-tag">TESTIMONIO</span>
+              <blockquote class="testimonial-quote">
+                <p>Soy abogada y necesitaba mejorar mi inglés para revisar contratos con empresas extranjeras y participar en reuniones con clientes internacionales.</p>
+                <p>Gracias a PEGAYO, encontré una alternativa que se ajustaba a mis objetivos profesionales.</p>
+                <p>Destaco la flexibilidad de horarios y las clases personalizadas, adaptadas a mi nivel y ritmo de aprendizaje.</p>
+                <p>Hoy puedo seguir fortaleciendo mi inglés y creciendo profesionalmente con una opción que realmente se adapta a mis necesidades.</p>
+              </blockquote>
+              <p class="testimonial-person"><strong>Mariana Pizarro</strong><small>Contratos y clientes internacionales</small></p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="beneficios">
+      <div class="container">
+        <div class="section-heading centered"><div><span class="section-kicker">PORQUÉ ELEGIR PEGAYO</span><h2>Menos ruido. Más avance.</h2></div><p>Conectar no es derivar: es acompañar la conversación hasta que la decisión se vuelve simple.</p></div>
+        <div class="benefit-grid">
+          <article class="benefit-card"><span class="benefit-icon">◎</span><h3>Un solo interlocutor</h3><p>No repites tu historia en cada área. Un equipo toma tu caso y lo sostiene hasta el final.</p></article>
+          <article class="benefit-card"><span class="benefit-icon">✳</span><h3>La solución correcta</h3><p>Te decimos cuándo una opción no te conviene. Preferimos una conexión honesta a una venta rápida.</p></article>
+          <article class="benefit-card"><span class="benefit-icon">↗</span><h3>Seguimiento visible</h3><p>Cada conversación tiene estado, responsable y próximos pasos. Nada queda en el aire.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section-pad" id="faq">
+      <div class="container faq-grid"><div><span class="section-kicker">¿TIENES DUDAS?</span><h2>Preguntas frecuentes.</h2><p>Lo que conviene saber antes de conectar.</p></div>
+        <div class="faq-list">
+          <details><summary>¿Qué es PEGAYO?<span>＋</span></summary><p>PEGAYO es una plataforma que conecta personas y organizaciones con programas, instituciones y soluciones que impulsan su crecimiento personal y profesional.</p></details>
+          <details><summary>¿Qué servicios ofrece PEGAYO?<span>＋</span></summary><p>Ofrecemos orientación para encontrar programas de formación, especialización profesional y soluciones para empresas, conectando cada necesidad con alternativas adecuadas. Nuestra primera línea de negocio son los idiomas.</p></details>
+          <details><summary>¿PEGAYO es un instituto de inglés?<span>＋</span></summary><p>No. PEGAYO es una plataforma independiente de orientación y conexión. Actualmente, contamos con los mejores programas de inglés a través de instituciones especializadas y personalizadas con las que trabajamos.</p></details>
+          <details><summary>¿Cómo puedo encontrar un programa que se adapte a mis necesidades?<span>＋</span></summary><p>Cuéntanos cuáles son tus objetivos, disponibilidad y presupuesto. Te ayudaremos a identificar y comparar alternativas que se ajusten a lo que buscas.</p></details>
+          <details><summary>¿Los programas tienen horarios flexibles?<span>＋</span></summary><p>Sí. Contamos con alternativas que ofrecen diferentes horarios y modalidades, según la institución y el programa elegido.</p></details>
+          <details><summary>¿Puedo elegir un programa según mi presupuesto?<span>＋</span></summary><p>¡Por supuesto! Consideramos tu presupuesto como uno de los criterios principales para encontrar alternativas que se ajusten a tus posibilidades.</p></details>
+          <details><summary>¿PEGAYO ofrece programas para profesionales y empresas?<span>＋</span></summary><p>Sí. Buscamos acercar soluciones de formación y desarrollo profesional tanto a personas como a organizaciones, de acuerdo con sus necesidades.</p></details>
+          <details><summary>¿Cómo puedo solicitar información o recibir asesoría?<span>＋</span></summary><p>Puedes escribirnos a través de WhatsApp o completar nuestro formulario de contacto. Te orientaremos para identificar las alternativas más adecuadas para ti y si aun te quedan dudas podemos agendar una llamada telefónica.</p></details>
+          <details><summary>¿Tiene algún costo recibir orientación de PEGAYO?<span>＋</span></summary><p>No tiene costo, estamos a tu disposición para orientarte y encontrar el mejor aliado para cumplir ese objetivo y lo mejor es que tendrás el acompañamiento de PEGAYO durante toda tu capacitación, nunca estarás solo.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="track-modal" id="modal-formacion" aria-labelledby="titulo-formacion">
+      <div class="track-modal-head">
+        <div>
+          <span class="section-kicker">PEGAYO · SOLUCIONES</span>
+          <h3 id="titulo-formacion">Formación profesional</h3>
+        </div>
+        <button type="button" class="track-modal-close" data-track-close aria-label="Cerrar">✕</button>
+      </div>
+      <div class="track-modal-body">
+        <ul>
+          <li>Inglés desde cero</li>
+          <li>Inglés por niveles</li>
+          <li>Inglés intensivo</li>
+          <li>Inglés one-on-one</li>
+          <li>Preparación para exámenes internacionales (TOEFL, IELTS, FCE, CAE)</li>
+        </ul>
+      </div>
+      <div class="track-modal-foot"><a class="button button-lime" href="https://wa.me/51960885901" target="_blank" rel="noopener">Iniciar una conversación <span>↗</span></a></div>
+    </dialog>
+    <dialog class="track-modal" id="modal-especializacion" aria-labelledby="titulo-especializacion">
+      <div class="track-modal-head">
+        <div>
+          <span class="section-kicker">PEGAYO · SOLUCIONES</span>
+          <h3 id="titulo-especializacion">Especialización profesional</h3>
+        </div>
+        <button type="button" class="track-modal-close" data-track-close aria-label="Cerrar">✕</button>
+      </div>
+      <div class="track-modal-body">
+        <ul>
+          <li>Fonética</li>
+          <li>Conversación con extranjeros</li>
+          <li>Gramática avanzada</li>
+          <li>Inglés técnico para comercio internacional</li>
+          <li>Inglés técnico para médicos y sector salud</li>
+          <li>Inglés técnico para ingenieros</li>
+          <li>Inglés técnico para odontólogos</li>
+          <li>Inglés técnico para marketing y publicidad</li>
+          <li>Inglés técnico para viajeros</li>
+          <li>Inglés técnico para negocios</li>
+          <li>Inglés técnico para turismo y hotelería</li>
+        </ul>
+      </div>
+      <div class="track-modal-foot"><a class="button button-lime" href="https://wa.me/51960885901" target="_blank" rel="noopener">Iniciar una conversación <span>↗</span></a></div>
+    </dialog>
+    <dialog class="track-modal" id="modal-desarrollo" aria-labelledby="titulo-desarrollo">
+      <div class="track-modal-head">
+        <div>
+          <span class="section-kicker">PEGAYO · SOLUCIONES</span>
+          <h3 id="titulo-desarrollo">Desarrollo profesional</h3>
+        </div>
+        <button type="button" class="track-modal-close" data-track-close aria-label="Cerrar">✕</button>
+      </div>
+      <div class="track-modal-body">
+        <p class="track-modal-lead">Inglés aplicado al entorno empresarial y profesional.</p>
+        <ul>
+          <li>Business meetings</li>
+          <li>Negotiations</li>
+          <li>Presentations</li>
+          <li>Professional writing</li>
+          <li>Business communication</li>
+          <li>Job interviews in English</li>
+        </ul>
+      </div>
+      <div class="track-modal-foot"><a class="button button-lime" href="https://wa.me/51960885901" target="_blank" rel="noopener">Iniciar una conversación <span>↗</span></a></div>
+    </dialog>
+    <dialog class="track-modal" id="modal-habilidades" aria-labelledby="titulo-habilidades">
+      <div class="track-modal-head">
+        <div>
+          <span class="section-kicker">PEGAYO · SOLUCIONES</span>
+          <h3 id="titulo-habilidades">Habilidades profesionales</h3>
+        </div>
+        <button type="button" class="track-modal-close" data-track-close aria-label="Cerrar">✕</button>
+      </div>
+      <div class="track-modal-body">
+        <p class="track-modal-lead">Desarrollo de competencias para destacar en el entorno laboral.</p>
+        <ul>
+          <li>Liderazgo</li>
+          <li>Comunicación efectiva</li>
+          <li>Negociación</li>
+          <li>Inteligencia emocional</li>
+          <li>Gestión del tiempo</li>
+          <li>Trabajo en equipo</li>
+        </ul>
+      </div>
+      <div class="track-modal-foot"><a class="button button-lime" href="https://wa.me/51960885901" target="_blank" rel="noopener">Iniciar una conversación <span>↗</span></a></div>
+    </dialog>
+    <dialog class="track-modal" id="modal-empresas" aria-labelledby="titulo-empresas">
+      <div class="track-modal-head">
+        <div>
+          <span class="section-kicker">PEGAYO · SOLUCIONES</span>
+          <h3 id="titulo-empresas">Soluciones empresariales</h3>
+        </div>
+        <button type="button" class="track-modal-close" data-track-close aria-label="Cerrar">✕</button>
+      </div>
+      <div class="track-modal-body">
+        <ul>
+          <li>Programas de inglés corporativo</li>
+          <li>Evaluación del nivel de inglés de colaboradores</li>
+          <li>Inglés para equipos comerciales</li>
+          <li>Inglés para atención al cliente</li>
+          <li>Inglés para gerencias y ejecutivos</li>
+          <li>Programas personalizados según objetivos empresariales</li>
+          <li>Formación virtual, presencial o híbrida</li>
+        </ul>
+      </div>
+      <div class="track-modal-foot"><a class="button button-lime" href="https://wa.me/51960885901" target="_blank" rel="noopener">Iniciar una conversación <span>↗</span></a></div>
+    </dialog>
+    <section class="contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">CONTACTO</span>
+          <h2>¿Tienes <em>dudas?</em></h2>
+          <p class="contact-lead">Contáctanos y cuéntanos tus requerimientos. Analizaremos juntos el plan que más te conviene.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.5 9 3.9l1.3 3.4-1.9 1.4a11.4 11.4 0 0 0 5.9 5.9l1.4-1.9 3.4 1.3.4 2.4a2 2 0 0 1-2.1 2.3A15.6 15.6 0 0 1 4.3 5.6 2 2 0 0 1 6.6 3.5Z"/></svg></span>
+              <div><strong>Llámanos</strong><a href="tel:+51960885901">+51 960 885 901</a></div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg></span>
+              <div><strong>Escríbenos</strong><a href="mailto:pegayo.connection@gmail.com">pegayo.connection@gmail.com</a></div>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contacto-form" novalidate>
+          <div class="contact-fields">
+            <label class="contact-field">Nombre completo<input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre" required></label>
+            <label class="contact-field">Correo electrónico<input type="email" name="correo" autocomplete="email" placeholder="tu@correo.com" required></label>
+          </div>
+          <label class="contact-field">Mensaje<textarea name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea></label>
+          <button type="submit" class="button button-lime contact-submit">Enviar Mensaje <span>&#8599;</span></button>
+          <p class="contact-note" id="contacto-nota" role="status" aria-live="polite">Sin backend: al enviar se abre tu correo con el mensaje listo.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="#inicio" aria-label="pegayo, inicio"><img src="assets/images/logo-pegayo.png" alt="" class="footer-logo"><span class="footer-word">Pegayo</span></a>
+          <p class="footer-copy">Pegayo © 2026. Todos los derechos reservados.</p>
+          <a class="footer-social" href="https://www.instagram.com/pegayocl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg> Visita nuestro perfil de Instagram</a>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#rutas">Formación profesional</a></li>
+            <li><a href="#rutas">Especialización profesional</a></li>
+            <li><a href="#rutas">Desarrollo profesional</a></li>
+            <li><a href="#rutas">Habilidades profesionales</a></li>
+            <li><a href="#rutas">Soluciones empresariales</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#rutas">Planes</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+            <li><span>Política de Privacidad</span></li>
+            <li><span>Términos &amp; Condiciones</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9 3.9l1.3 3.4-1.9 1.4a11.4 11.4 0 0 0 5.9 5.9l1.4-1.9 3.4 1.3.4 2.4a2 2 0 0 1-2.1 2.3A15.6 15.6 0 0 1 4.3 5.6 2 2 0 0 1 6.6 3.5Z"/></svg><a href="tel:+51960885901">+51 960 885 901</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.6 7 8.4 6 8.4-6"/></svg><a href="mailto:pegayo.connection@gmail.com">pegayo.connection@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal"><span>Pegayo © 2026 | Conectamos personas con oportunidades</span></div>
+    </div>
+  </footer>
+
+  <a class="wsp-float" href="https://wa.me/51960885901" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.8 3.1 15.94c0 2.28.6 4.5 1.73 6.46L3 29l6.78-1.78a12.9 12.9 0 0 0 6.25 1.6h.01c7.13 0 12.93-5.8 12.93-12.94C28.97 8.8 23.17 3 16.04 3Zm0 23.7c-1.9 0-3.77-.51-5.4-1.48l-.39-.23-4.02 1.05 1.08-3.92-.25-.4a10.72 10.72 0 0 1-1.65-5.73c0-5.93 4.83-10.75 10.77-10.75 2.88 0 5.58 1.12 7.61 3.15a10.68 10.68 0 0 1 3.15 7.6c0 5.94-4.83 10.76-10.76 10.76Zm5.9-8.06c-.32-.16-1.9-.94-2.2-1.04-.3-.11-.51-.16-.72.16-.21.32-.83.96-1.02 1.16-.19.2-.37.21-.69.07-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65 0 1.56 1.14 3.07 1.3 3.28.16.21 2.2 3.36 5.33 4.71.74.32 1.32.51 1.77.65.74.24 1.42.2 1.95.12.6-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg></a>
+
+  <script src="script.js"></script>
+</body>
+</html>
