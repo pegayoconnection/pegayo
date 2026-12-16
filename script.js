@@ -101,3 +101,12 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
     }
   });
 });
+
+// Dropdown "Programas de inglés": "Empresa" lleva a la sección de rutas
+// y abre la ventana emergente de Soluciones empresariales (7 rutas).
+document.querySelectorAll('[data-modal]').forEach(enlace => {
+  enlace.addEventListener('click', () => {
+    const modal = document.getElementById('modal-' + enlace.dataset.modal);
+    if (modal && typeof modal.showModal === 'function') modal.showModal();
+  });
+});
