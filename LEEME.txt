@@ -15,15 +15,10 @@ ARCHIVOS
   degradado que la difumina hacia la izquierda y deja el texto legible.
 - assets/images/logo-pegayo.png: logotipo.
 - assets/images/modulo1.jpg ... modulo5.jpg: una foto por tarjeta de la sección
-  "Cinco rutas para dominar el inglés". Todas son 1200x800 (3:2) y pesan entre
-  110 y 190 KB. Los originales que llegaron del cliente (PNG/JPEG en otras
-  medidas) quedaron en _originales/ y no se publican.
-  Asignación actual (los números de archivo no siguen el orden de las tarjetas):
-    Tarjeta 1 Formación profesional ........ modulo1.jpg (campus)
-    Tarjeta 2 Especialización profesional .. modulo3.jpg (logística / puerto)
-    Tarjeta 3 Desarrollo profesional ....... modulo4.jpg (reunión de negocios)
-    Tarjeta 4 Habilidades profesionales .... modulo2.jpg (salud, obra, oficina)
-    Tarjeta 5 Soluciones empresariales ..... modulo5.jpg (convenio)
+  "Cinco rutas para dominar el inglés", en orden (formación, especialización,
+  desarrollo, habilidades, empresariales). Todas son 1200x800 (3:2) y pesan
+  entre 110 y 185 KB. Los originales que llegaron del cliente (PNG/JPEG en
+  otras medidas) quedaron en _originales/ y no se publican.
 - assets/images/resena-1.jpeg y resena-2.jpeg: fotos de los testimonios. Las
   siguientes van como resena-3.jpeg, resena-4.jpeg... (nombres sin tildes ni
   espacios para que la URL sea segura en cualquier servidor).
@@ -125,11 +120,6 @@ Instagram, TikTok o cualquier bio:  https://pegayo.vercel.app/links.html
     #inicio, #nuestra-solucion, #rutas, #como-funciona, #faq
 - El último botón, en color coral, abre WhatsApp con el mensaje ya escrito.
 - Debajo hay tres iconos: WhatsApp, Instagram y correo.
-- Usa la misma paleta que la landing (bloque :root dentro del propio archivo):
-  fondo crema #F8F7F1 con halos verde, celeste y coral; textos azul #0B2D52;
-  circulos numerados celeste #6EC1D6; flechas, separadores y boton de WhatsApp
-  en coral #E74C3C; pie a todo el ancho en verde #7CB342 con textos en azul,
-  igual que el pie de la landing (el blanco sobre ese verde solo da 2.5:1).
 - Es autocontenida: los estilos están dentro del propio archivo y solo carga
   la tipografía desde Google Fonts y el logotipo de assets/images/. Si se sube
   sola a otro hosting, basta copiar links.html y el logotipo.
@@ -157,13 +147,6 @@ IDENTIDAD PEGAYO
 - Crema: #F8F7F1
 El logotipo es assets/images/logo-pegayo.png (3:2, con el loro, el nombre y la
 bajada "Creamos conexiones con oportunidades reales").
-
--- Menú navegación: añade un dropdown en "Programas de ingles"
-- El elemento "Programas de ingles" en la barra ahora muestra un menú al pasar el mouse
-- Opción "Persona": enlace a la sección de inicio/principal
-- Opción "Empresa": enlace a la sección de Soluciones empresariales / Directivos firmando convenio
-- Diseño: fondo crema, sombra suave, texto en azul, al pasar el mouse el texto cambia a verde y fondo ligero
-- Visible en escritorio y móvil (en móvil se muestra siempre por tap)
 
 PALETA EN EL CSS (bloque :root de style.css y css/portal.css)
 La marca se apoya en estos siete códigos, más blanco. Cualquier variación de
