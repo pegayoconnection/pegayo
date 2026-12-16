@@ -14,8 +14,11 @@ ARCHIVOS
 - assets/images/fondo.jpg: foto del hero. Va como fondo de la sección, con un
   degradado que la difumina hacia la izquierda y deja el texto legible.
 - assets/images/logo-pegayo.png: logotipo.
-- assets/images/modulo1.jpg: foto de las cinco tarjetas de soluciones
-  (1200x797). El PNG original quedó en _originales/.
+- assets/images/modulo1.jpg ... modulo5.jpg: una foto por tarjeta de la sección
+  "Cinco rutas para dominar el inglés", en orden (formación, especialización,
+  desarrollo, habilidades, empresariales). Todas son 1200x800 (3:2) y pesan
+  entre 110 y 185 KB. Los originales que llegaron del cliente (PNG/JPEG en
+  otras medidas) quedaron en _originales/ y no se publican.
 - assets/images/resena-1.jpeg y resena-2.jpeg: fotos de los testimonios. Las
   siguientes van como resena-3.jpeg, resena-4.jpeg... (nombres sin tildes ni
   espacios para que la URL sea segura en cualquier servidor).
@@ -137,29 +140,31 @@ disponibilidad para Perú antes de añadir afirmaciones específicas.
 IDENTIDAD PEGAYO
 - Nombre de marca: PEGAYO
 - Eslogan: Conectamos personas con oportunidades
-- Azul petróleo: #164B5A
-- Verde lima: #A8C957
-- Celeste: #63B6C9
-- Coral: #E85B45
-- Crema arena: #F2E8D8
-- Verde musgo: #285B43
-- Verde salvia: #8BAA83
-El logotipo se encuentra en pegayo-logo.png.
+- Azul profundo: #0B2D52
+- Verde natural: #7CB342
+- Celeste: #6EC1D6
+- Rojo coral: #E74C3C
+- Crema: #F8F7F1
+El logotipo es assets/images/logo-pegayo.png (3:2, con el loro, el nombre y la
+bajada "Creamos conexiones con oportunidades reales").
 
 PALETA EN EL CSS (bloque :root de style.css y css/portal.css)
 La marca se apoya en estos siete códigos, más blanco. Cualquier variación de
 tono se obtiene con transparencia de esos mismos colores. Los grises de apoyo
-(#52676a para texto, #f8f5ee y #f5f7f4 para fondos claros) no son colores de
+(#52676a para texto, #F8F7F1 y #f5f7f4 para fondos claros) no son colores de
 marca: solo dan descanso entre secciones.
 
-  --azul:   #164B5A  -> textos, títulos, barra de anuncio, CTA y pie
-  --verde:  #A8C957  -> acentos y detalles de marca
-  --cielo:  #63B6C9  -> apoyos sobre fondo oscuro
-  --coral:  #E85B45  -> acento principal: palabras del titular, botón,
+  --azul:   #0B2D52  -> textos, títulos, barra de anuncio y banda CTA
+  --verde:  #7CB342  -> botones (incluido "Contáctanos"), pie de página y
+              acentos de marca. Sobre este verde el texto va en azul: el
+              blanco solo alcanza 2.5:1 de contraste y el azul llega a 5.5:1
+  --cielo:  #6EC1D6  -> apoyos y anillos de foco
+  --coral:  #E74C3C  -> acento principal: palabras del titular, botón,
               iconos, numeros de paso, signos de la FAQ y etiquetas
-  --crema:  #F2E8D8  -> fondos cálidos (testimonios, iconos)
-  --musgo:  #285B43  -> kickers y textos secundarios sobre fondo claro
-  --salvia: #8BAA83  -> bordes suaves y avatares
+  --crema:  #F8F7F1  -> fondos claros (hero, testimonios, contacto)
+  --musgo:  #4A7524  -> verde oscuro derivado del verde de marca, solo para
+              texto pequeño (kickers) porque #7CB342 no llega a 3:1
+  --salvia: #A6CB84  -> avatares y detalles suaves
 
 Para cambiar la marca en el futuro basta con editar los valores del bloque :root
 al inicio de cada hoja de estilos; el resto del diseño los hereda.
@@ -167,11 +172,11 @@ al inicio de cada hoja de estilos; el resto del diseño los hereda.
 
 HERO (FOTO DE FONDO)
 La foto es el fondo de la sección .hero, no un bloque aparte:
-  - en escritorio se ve a la derecha y un degradado horizontal de #f8f5ee la
+  - en escritorio se ve a la derecha y un degradado horizontal de #F8F7F1 la
     difumina hacia la izquierda, donde va el texto
   - en escritorio la sección mide 1344 px y el texto arranca a 48 px del borde;
-    el titular se limita a 660 px (con text-wrap: balance) para que entre en dos
-    líneas sin comerse la foto
+    el titular mide 80 px y se limita a 660 px (con text-wrap: balance) para que
+    respire en tres líneas sin comerse la foto
   - el degradado es opaco hasta ~48% del ancho y cae rápido hasta desaparecer en
     88%: la foto se ve desde el centro y las caras quedan limpias a la derecha
   - en escritorio la sección mide el alto de la pantalla menos la cabecera y la
@@ -267,9 +272,10 @@ botón (id="contacto-nota") informa qué pasó. Para recibir los mensajes en un
 servidor hay que conectar el formulario a un servicio de envío.
 
 El pie (.site-footer) reproduce el de Global Office: cuatro columnas
-(marca con logo y "Pegayo", Servicios, Empresa y Contacto), enlaces en verde
-salvia al pasar el mouse y una línea final con
-"Pegayo © 2026 | Conectamos personas con oportunidades".
+(marca con logo y "Pegayo", Servicios, Empresa y Contacto) sobre fondo verde
+natural #7CB342. Como el blanco sobre ese verde solo da 2.5:1 de contraste,
+todos los textos, iconos y la línea divisoria del pie van en azul #0B2D52
+(5.5:1) y los enlaces se subrayan al pasar el mouse.
 
 El botón flotante de WhatsApp (.wsp-float) queda fijo en la esquina inferior
 derecha en todas las pantallas y abre https://wa.me/51960885901.
