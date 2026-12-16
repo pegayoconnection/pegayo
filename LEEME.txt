@@ -125,6 +125,11 @@ Instagram, TikTok o cualquier bio:  https://pegayo.vercel.app/links.html
     #inicio, #nuestra-solucion, #rutas, #como-funciona, #faq
 - El último botón, en color coral, abre WhatsApp con el mensaje ya escrito.
 - Debajo hay tres iconos: WhatsApp, Instagram y correo.
+- Usa la misma paleta que la landing (bloque :root dentro del propio archivo):
+  fondo crema #F8F7F1 con halos verde, celeste y coral; textos azul #0B2D52;
+  circulos numerados celeste #6EC1D6; flechas, separadores y boton de WhatsApp
+  en coral #E74C3C; pie a todo el ancho en verde #7CB342 con textos en azul,
+  igual que el pie de la landing (el blanco sobre ese verde solo da 2.5:1).
 - Es autocontenida: los estilos están dentro del propio archivo y solo carga
   la tipografía desde Google Fonts y el logotipo de assets/images/. Si se sube
   sola a otro hosting, basta copiar links.html y el logotipo.

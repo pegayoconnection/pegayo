@@ -27,7 +27,7 @@
       --coral:#E74C3C;
       --crema:#F8F7F1;
       --musgo:#4A7524;
-      --texto:#52676a;
+      --texto:rgba(11,45,82,.78);
       --linea:rgba(11,45,82,.13);
       --sombra:0 8px 22px rgba(11,45,82,.08);
       --sombra-alta:0 16px 34px rgba(11,45,82,.16);
@@ -37,22 +37,21 @@
     body{
       margin:0;
       min-height:100vh;
-      padding:54px 20px 38px;
       display:flex;
-      justify-content:center;
-      align-items:flex-start;
+      flex-direction:column;
+      align-items:center;
       font-family:"DM Sans",sans-serif;
       font-weight:400;
       color:var(--azul);
       line-height:1.6;
       background:
-        radial-gradient(900px 520px at 10% -10%, rgba(124,179,66,.22), transparent 62%),
-        radial-gradient(780px 480px at 94% 2%, rgba(110,193,214,.24), transparent 60%),
+        radial-gradient(900px 520px at 10% -10%, rgba(124,179,66,.30), transparent 62%),
+        radial-gradient(780px 480px at 94% 2%, rgba(110,193,214,.32), transparent 60%),
         radial-gradient(760px 460px at 50% 108%, rgba(231,76,60,.12), transparent 66%),
         var(--crema);
       background-repeat:no-repeat;
     }
-    .bio{width:min(100%,440px);display:grid;gap:26px;text-align:center}
+    .bio{width:min(100%,480px);display:grid;gap:26px;text-align:center;padding:54px 20px 44px}
 
     /* ---------- Encabezado ---------- */
     .bio-head{display:grid;justify-items:center;gap:0}
@@ -126,7 +125,7 @@
       flex:0 0 27px;width:27px;height:27px;
       display:grid;place-items:center;
       border-radius:50%;
-      background:rgba(242,232,216,.95);
+      background:rgba(110,193,214,.20);
       color:var(--musgo);
       font-size:10px;
       font-weight:700;
@@ -183,23 +182,28 @@
     .social svg.wa{fill:currentColor;stroke:none;width:20px;height:20px}
 
     /* ---------- Pie ---------- */
-    .bio-foot{
+    .page-foot{
+      width:100%;
+      margin-top:auto;
+      background:var(--verde);
+      color:var(--azul);
+      padding:22px 20px 20px;
       display:grid;
+      justify-items:center;
       gap:6px;
-      padding-top:6px;
       font-size:11px;
       letter-spacing:.4px;
-      color:rgba(82,103,106,.85);
+      text-align:center;
     }
-    .bio-foot a{color:var(--musgo);text-decoration:none;border-bottom:1px solid rgba(40,91,67,.28);justify-self:center;width:fit-content;letter-spacing:.6px}
-    .bio-foot a:hover{color:var(--coral);border-color:var(--coral)}
-    .bio-foot .copy{font-size:10px;color:rgba(82,103,106,.7);letter-spacing:.2px}
+    .page-foot a{color:var(--azul);text-decoration:none;border-bottom:1px solid rgba(11,45,82,.35);letter-spacing:.6px}
+    .page-foot a:hover{text-decoration:underline;border-color:var(--azul)}
+    .page-foot .copy{font-size:10px;color:rgba(11,45,82,.75);letter-spacing:.2px}
 
     @media (prefers-reduced-motion:reduce){
       .link-card,.link-card:hover,.social a,.social a:hover,.link-arrow{transition:none;transform:none}
     }
     @media (max-width:400px){
-      body{padding:40px 16px 32px}
+      .bio{padding:40px 16px 32px}
       h1{font-size:40px}
       .link-card{padding:14px 15px;min-height:56px;gap:11px}
       .link-label{font-size:14px}
@@ -260,10 +264,11 @@
       </a>
     </div>
 
-    <footer class="bio-foot">
-      <a href="https://pegayo.vercel.app/">pegayo.vercel.app</a>
-      <span class="copy">Pegayo © 2026 · Conectamos personas con oportunidades</span>
-    </footer>
   </main>
+
+  <footer class="page-foot">
+    <a href="https://pegayo.vercel.app/">pegayo.vercel.app</a>
+    <span class="copy">Pegayo © 2026 · Conectamos personas con oportunidades</span>
+  </footer>
 </body>
 </html>
