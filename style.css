@@ -150,7 +150,7 @@ max-w-xs{max-width:20rem}
 h1,h2,h3,h4{text-transform:uppercase}
 
 /* Frase destacada del hero */
-.hero-next{margin:-6px 0 26px;font-family:DM Sans,sans-serif;font-weight:800;font-size:clamp(20px,2.2vw,28px);line-height:1.25;letter-spacing:.3px;color:var(--azul);text-transform:uppercase}
+.hero-next{margin:-6px 0 24px;font-family:DM Sans,sans-serif;font-weight:400;font-size:clamp(17px,1.9vw,21px);line-height:1.8;letter-spacing:0;color:var(--texto);text-transform:none}
 
 /* Conócenos / Quiénes somos */
 .about-section{background:#fff}
@@ -182,7 +182,7 @@ h1,h2,h3,h4{text-transform:uppercase}
 }
 @media(max-width:760px){
   .hero h1{font-size:42px!important;letter-spacing:-1.2px}
-  .hero-next{font-size:19px;margin:0 0 22px}
+  .hero-next{font-size:18px;margin:0 0 20px}
   .intro-grid h2{font-size:28px!important}
   .choose-copy h2,.section-heading h2,.faq-grid h2{font-size:27px!important;letter-spacing:-.9px}
   .about-copy h2{font-size:27px}
