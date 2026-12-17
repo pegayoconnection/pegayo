@@ -206,8 +206,8 @@ del hero apuntan aquí.
 TARJETAS DE SOLUCIONES (UNA CONEXIÓN QUE ABRE CAMINOS)
 Debajo del titular de la sección .intro-strip va la categoría "CURSOS DE
 INGLÉS" (.track-category: rótulo, titular y bajada separados por una línea) y
-después .track-grid con cinco tarjetas: Formación profesional, Especialización
-profesional, Desarrollo profesional, Habilidades profesionales y Soluciones
+después .track-grid con cuatro tarjetas: Formación profesional, Especialización
+profesional, Preparación para exámenes internacionales y Soluciones
 empresariales.
   - cada tarjeta es un <article class="track-card"> con la foto, el número de
     rutas (.track-meta), el título, un resumen y el botón "Ver detalles"
