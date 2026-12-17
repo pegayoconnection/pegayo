@@ -58,13 +58,13 @@
     /* ---------- Encabezado ---------- */
     .bio-head{display:grid;justify-items:center;gap:0}
     .avatar{
-      width:140px;height:100px;
-      border-radius:22px;
+      width:160px;height:auto;
       object-fit:contain;
-      background:#fff;
-      padding:8px;
-      border:1px solid rgba(11,45,82,.10);
-      box-shadow:var(--sombra-alta);
+      background:transparent;
+      border:0;
+      border-radius:0;
+      padding:0;
+      box-shadow:none;
       display:block;
     }
     h1{
@@ -86,7 +86,8 @@
       color:var(--texto);
       text-wrap:balance;
     }
-    .hero-next{
+    .hero-next,
+    .bio-head h2{
       margin:10px 0 0;
       font-family:"DM Sans",sans-serif;
       font-weight:400;
@@ -160,6 +161,55 @@
     }
     .link-card:hover .link-arrow{transform:translate(2px,-2px)}
 
+    /* Desplegable de Programas de inglés */
+    .link-dropdown{display:grid;gap:10px}
+    .link-toggle{
+      width:100%;
+      font:inherit;
+      text-align:left;
+      cursor:pointer;
+      appearance:none;
+      -webkit-appearance:none;
+    }
+    .link-toggle .link-arrow{transition:transform .18s ease}
+    .link-toggle:hover .link-arrow{transform:translateY(2px)}
+    .link-toggle[aria-expanded="true"] .link-arrow{transform:rotate(180deg)}
+    .link-toggle[aria-expanded="true"]:hover .link-arrow{transform:rotate(180deg)}
+    .link-submenu{
+      display:grid;
+      gap:10px;
+      margin:0 0 2px 18px;
+      padding-left:16px;
+      border-left:2px solid rgba(182,215,146,.7);
+    }
+    .link-submenu[hidden]{display:none}
+    .link-sub{
+      display:flex;
+      align-items:center;
+      gap:11px;
+      min-height:50px;
+      padding:11px 16px;
+      border-radius:14px;
+      background:rgba(255,255,255,.78);
+      border:1px solid rgba(11,45,82,.10);
+      box-shadow:0 6px 16px rgba(11,45,82,.06);
+      color:var(--azul);
+      text-decoration:none;
+      font-size:14px;
+      font-weight:600;
+      transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+    }
+    .link-sub:hover{
+      transform:translateY(-2px);
+      background:#fff;
+      border-color:rgba(231,76,60,.42);
+      box-shadow:var(--sombra);
+    }
+    .link-sub:focus-visible{outline:2px solid var(--cielo);outline-offset:3px}
+    .link-sub .sub-dot{width:7px;height:7px;border-radius:50%;background:var(--coral);flex:0 0 auto}
+    .link-sub .link-arrow{font-size:14px}
+    .link-sub:hover .link-arrow{transform:translate(2px,-2px)}
+
     /* Enlace destacado (WhatsApp) */
     .link-card.is-primary{
       background:var(--coral);
@@ -221,11 +271,9 @@
 <body>
   <main class="bio">
     <header class="bio-head">
-      <img class="avatar" src="assets/images/logo-pegayo.png" alt="Pegayo" width="140" height="100" decoding="async">
-      <h1>Pegayo</h1>
-      <p class="tagline">Conectamos tu talento con nuevas oportunidades.</p>
-      <p class="hero-next">Tu próximo paso comienza con inglés</p>
-      <p class="kicker">Aprender <span>·</span> Crecer <span>·</span> Conectar <span>·</span> Avanzar</p>
+      <img class="avatar" src="assets/images/logo-pegayo-sinfondo.png" alt="Pegayo" width="140" height="100" decoding="async">
+      <H2>Tu próximo paso comienza con inglés</H2>
+      <p class="kicker">CONEXION <span>·</span> OPORTUNIDAD <span>·</span> CONECTAR <span>·</span> PROYECCION</p>
     </header>
 
     <nav class="links" aria-label="Secciones de la web de Pegayo">
@@ -234,11 +282,25 @@
         <span class="link-label">Inicio</span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link-card" href="https://pegayo.vercel.app/#rutas">
-        <span class="link-num" aria-hidden="true">02</span>
-        <span class="link-label">Programas de inglés</span>
-        <span class="link-arrow" aria-hidden="true">↗</span>
-      </a>
+      <div class="link-dropdown">
+        <button type="button" class="link-card link-toggle" id="btn-programas" aria-expanded="false" aria-controls="submenu-programas">
+          <span class="link-num" aria-hidden="true">02</span>
+          <span class="link-label">Programas de inglés</span>
+          <span class="link-arrow" aria-hidden="true">▾</span>
+        </button>
+        <div class="link-submenu" id="submenu-programas" hidden>
+          <a class="link-sub" href="https://pegayo.vercel.app/#rutas">
+            <span class="sub-dot" aria-hidden="true"></span>
+            <span class="link-label">Persona</span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="link-sub" href="https://pegayo.vercel.app/?programa=empresas#rutas">
+            <span class="sub-dot" aria-hidden="true"></span>
+            <span class="link-label">Empresa</span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
       <a class="link-card" href="https://pegayo.vercel.app/#como-funciona">
         <span class="link-num" aria-hidden="true">03</span>
         <span class="link-label">¿Cómo funcionamos?</span>
@@ -288,5 +350,16 @@
       <span class="copy">Pegayo © 2026 · Conectamos personas con oportunidades</span>
     </footer>
   </main>
+  <script>
+    const toggleProgramas = document.getElementById('btn-programas');
+    const submenuProgramas = document.getElementById('submenu-programas');
+    if (toggleProgramas && submenuProgramas) {
+      toggleProgramas.addEventListener('click', () => {
+        const abierto = toggleProgramas.getAttribute('aria-expanded') === 'true';
+        toggleProgramas.setAttribute('aria-expanded', String(!abierto));
+        submenuProgramas.hidden = abierto;
+      });
+    }
+  </script>
 </body>
 </html>

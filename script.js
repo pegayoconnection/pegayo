@@ -110,3 +110,11 @@ document.querySelectorAll('[data-modal]').forEach(enlace => {
     if (modal && typeof modal.showModal === 'function') modal.showModal();
   });
 });
+
+// Si se llega desde links.html con ?programa=empresas, abre el modal de Empresas.
+if (new URLSearchParams(window.location.search).get('programa') === 'empresas') {
+  const modalEmpresas = document.getElementById('modal-empresas');
+  if (modalEmpresas && typeof modalEmpresas.showModal === 'function') {
+    modalEmpresas.showModal();
+  }
+}
