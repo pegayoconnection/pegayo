@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Todos los enlaces de Pegayo en un solo lugar: inicio, nuestras soluciones, rutas de formación, cómo funcionamos y preguntas frecuentes.">
+  <meta name="description" content="Todos los enlaces de Pegayo en un solo lugar: inicio, programas de inglés, cómo funcionamos, testimonios, por qué elegir Pegayo, conócenos, preguntas frecuentes y contacto.">
   <meta name="theme-color" content="#F8F7F1">
-  <title>Pegayo | Links</title>
+  <title>PEGAYO | Links</title>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Pegayo">
-  <meta property="og:title" content="Pegayo | Links">
+  <meta property="og:title" content="PEGAYO | Links">
   <meta property="og:description" content="Conectamos tu talento con nuevas oportunidades. Todos nuestros enlaces en un solo lugar.">
   <meta property="og:image" content="https://pegayo.vercel.app/assets/images/logo-pegayo.png">
   <meta property="og:url" content="https://pegayo.vercel.app/links.html">
@@ -17,7 +17,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root{
@@ -27,8 +27,9 @@
       --coral:#E74C3C;
       --crema:#F8F7F1;
       --musgo:#4A7524;
+      --salvia:#A6CB84;
       --texto:#52676a;
-      --linea:rgba(11,45,82,.13);
+      --linea:#e8ece8;
       --sombra:0 8px 22px rgba(11,45,82,.08);
       --sombra-alta:0 16px 34px rgba(11,45,82,.16);
     }
@@ -46,13 +47,13 @@
       color:var(--azul);
       line-height:1.6;
       background:
-        radial-gradient(900px 520px at 10% -10%, rgba(124,179,66,.22), transparent 62%),
+        radial-gradient(900px 520px at 10% -10%, rgba(182,215,146,.24), transparent 62%),
         radial-gradient(780px 480px at 94% 2%, rgba(110,193,214,.24), transparent 60%),
         radial-gradient(760px 460px at 50% 108%, rgba(231,76,60,.12), transparent 66%),
         var(--crema);
       background-repeat:no-repeat;
     }
-    .bio{width:min(100%,440px);display:grid;gap:26px;text-align:center}
+    .bio{width:min(100%,460px);display:grid;gap:26px;text-align:center}
 
     /* ---------- Encabezado ---------- */
     .bio-head{display:grid;justify-items:center;gap:0}
@@ -68,26 +69,37 @@
     }
     h1{
       font-family:"Cormorant Garamond",serif;
-      font-style:italic;
+      font-style:normal;
       font-weight:600;
-      font-size:46px;
+      font-size:44px;
       line-height:1.06;
-      letter-spacing:-1.4px;
+      letter-spacing:-.8px;
+      text-transform:uppercase;
       margin:18px 0 8px;
+      color:var(--azul);
     }
     .tagline{
       margin:0;
-      max-width:330px;
+      max-width:350px;
       font-size:15px;
       line-height:1.6;
+      color:var(--texto);
+      text-wrap:balance;
+    }
+    .hero-next{
+      margin:10px 0 0;
+      font-family:"DM Sans",sans-serif;
+      font-weight:400;
+      font-size:16px;
+      line-height:1.7;
       color:var(--texto);
       text-wrap:balance;
     }
     .kicker{
       margin:14px 0 0;
       font-size:10px;
-      font-weight:700;
-      letter-spacing:1.8px;
+      font-weight:800;
+      letter-spacing:1.7px;
       text-transform:uppercase;
       color:var(--musgo);
     }
@@ -126,7 +138,7 @@
       flex:0 0 27px;width:27px;height:27px;
       display:grid;place-items:center;
       border-radius:50%;
-      background:rgba(242,232,216,.95);
+      background:rgba(182,215,146,.38);
       color:var(--musgo);
       font-size:10px;
       font-weight:700;
@@ -157,7 +169,7 @@
     .link-card.is-primary .link-label{font-weight:600}
     .link-card.is-primary .link-arrow{color:#fff}
     .link-card.is-primary .link-num{background:rgba(255,255,255,.22);color:#fff}
-    .link-card.is-primary:hover{background:#C93C2E;border-color:transparent}
+    .link-card.is-primary:hover{background:var(--musgo);border-color:transparent}
 
     /* ---------- Redes ---------- */
     .social{
@@ -191,7 +203,7 @@
       letter-spacing:.4px;
       color:rgba(82,103,106,.85);
     }
-    .bio-foot a{color:var(--musgo);text-decoration:none;border-bottom:1px solid rgba(40,91,67,.28);justify-self:center;width:fit-content;letter-spacing:.6px}
+    .bio-foot a{color:var(--musgo);text-decoration:none;border-bottom:1px solid rgba(74,117,36,.3);justify-self:center;width:fit-content;letter-spacing:.6px}
     .bio-foot a:hover{color:var(--coral);border-color:var(--coral)}
     .bio-foot .copy{font-size:10px;color:rgba(82,103,106,.7);letter-spacing:.2px}
 
@@ -200,7 +212,7 @@
     }
     @media (max-width:400px){
       body{padding:40px 16px 32px}
-      h1{font-size:40px}
+      h1{font-size:38px}
       .link-card{padding:14px 15px;min-height:56px;gap:11px}
       .link-label{font-size:14px}
     }
@@ -210,8 +222,9 @@
   <main class="bio">
     <header class="bio-head">
       <img class="avatar" src="assets/images/logo-pegayo.png" alt="Pegayo" width="140" height="100" decoding="async">
-      <h1>pegayo</h1>
-      <p class="tagline">Creamos conexiones que generan crecimiento.</p>
+      <h1>Pegayo</h1>
+      <p class="tagline">Conectamos tu talento con nuevas oportunidades.</p>
+      <p class="hero-next">Tu próximo paso comienza con inglés</p>
       <p class="kicker">Aprender <span>·</span> Crecer <span>·</span> Conectar <span>·</span> Avanzar</p>
     </header>
 
@@ -221,28 +234,38 @@
         <span class="link-label">Inicio</span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link-card" href="https://pegayo.vercel.app/#nuestra-solucion">
-        <span class="link-num" aria-hidden="true">02</span>
-        <span class="link-label">Nuestras soluciones</span>
-        <span class="link-arrow" aria-hidden="true">↗</span>
-      </a>
       <a class="link-card" href="https://pegayo.vercel.app/#rutas">
-        <span class="link-num" aria-hidden="true">03</span>
-        <span class="link-label">Rutas</span>
+        <span class="link-num" aria-hidden="true">02</span>
+        <span class="link-label">Programas de inglés</span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
       <a class="link-card" href="https://pegayo.vercel.app/#como-funciona">
-        <span class="link-num" aria-hidden="true">04</span>
+        <span class="link-num" aria-hidden="true">03</span>
         <span class="link-label">¿Cómo funcionamos?</span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link-card" href="https://pegayo.vercel.app/#faq">
+      <a class="link-card" href="https://pegayo.vercel.app/#testimonios">
+        <span class="link-num" aria-hidden="true">04</span>
+        <span class="link-label">Testimonios</span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://pegayo.vercel.app/#beneficios">
         <span class="link-num" aria-hidden="true">05</span>
+        <span class="link-label">Por qué elegir Pegayo</span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://pegayo.vercel.app/#conocenos">
+        <span class="link-num" aria-hidden="true">06</span>
+        <span class="link-label">Conócenos</span>
+        <span class="link-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://pegayo.vercel.app/#faq">
+        <span class="link-num" aria-hidden="true">07</span>
         <span class="link-label">Preguntas frecuentes</span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
       <a class="link-card is-primary" href="https://wa.me/51960885901?text=%C2%A1Hola!%20Vengo%20de%20la%20p%C3%A1gina%20de%20Pegayo%20y%20quiero%20informaci%C3%B3n%20sobre%20sus%20programas." target="_blank" rel="noopener">
-        <span class="link-num" aria-hidden="true">06</span>
+        <span class="link-num" aria-hidden="true">08</span>
         <span class="link-label">Iniciar una conversación</span>
         <span class="link-arrow" aria-hidden="true">↗</span>
       </a>
