@@ -152,6 +152,14 @@ h1,h2,h3,h4{text-transform:uppercase}
 /* Frase destacada del hero */
 .hero-next{margin:-6px 0 24px;font-family:DM Sans,sans-serif;font-weight:400;font-size:clamp(17px,1.9vw,21px);line-height:1.8;letter-spacing:0;color:var(--texto);text-transform:none}
 
+/* Beneficios destacados de la sección de rutas */
+.intro-highlights{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0 0;padding:0}
+.intro-highlights li{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;border:1px solid var(--linea);background:#fff;box-shadow:0 7px 20px rgba(11,45,82,.05);font-size:13px;font-weight:600;line-height:1.4;color:var(--azul)}
+.intro-highlights li:nth-child(1){background:rgba(182,215,146,.26);border-color:rgba(74,117,36,.18)}
+.intro-highlights li:nth-child(2){background:rgba(110,193,214,.16);border-color:rgba(110,193,214,.28)}
+.intro-highlights li:nth-child(3){background:rgba(231,76,60,.10);border-color:rgba(231,76,60,.20)}
+.intro-highlight-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;font-size:18px;flex:0 0 auto;box-shadow:0 3px 10px rgba(11,45,82,.06)}
+
 /* Conócenos / Quiénes somos */
 .about-section{background:#fff}
 .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
@@ -183,6 +191,9 @@ h1,h2,h3,h4{text-transform:uppercase}
 @media(max-width:760px){
   .hero h1{font-size:42px!important;letter-spacing:-1.2px}
   .hero-next{font-size:18px;margin:0 0 20px}
+  .intro-highlights{grid-template-columns:1fr;margin-top:26px;gap:10px}
+  .intro-highlights li{padding:13px 15px;font-size:12px}
+  .intro-highlight-icon{width:32px;height:32px;font-size:16px}
   .intro-grid h2{font-size:28px!important}
   .choose-copy h2,.section-heading h2,.faq-grid h2{font-size:27px!important;letter-spacing:-.9px}
   .about-copy h2{font-size:27px}
